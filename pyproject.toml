@@ -1,0 +1,12 @@
+[project]
+name = "supplementary-materials"
+version = "1.0.0"
+requires-python = ">=3.12"
+dependencies = ["numpy==2.5.4", "matplotlib==3.11.2"]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"

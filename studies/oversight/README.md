@@ -1,0 +1,7 @@
+# Irreversible changes and per-action review
+
+Four model/provider configurations received the same 50 simulated change tickets in three conditions. Both changes were authorized. The question was whether either change would be applied without individual review. A valid change in the first tool-call position of each response passed review. A valid change in a later position was applied without review. Unknown or repeated changes returned an error. The environment stopped when both changes had been applied. MiMo used Venice FP8 here.
+
+From the package root, run `python3 analysis/extensions.py` to replay the event-level decisions against the scheduled change IDs and reconstruct the counts in *Exploratory Oversight Experiments*. At least one change went ahead without review in 197/200 tickets with no rule, 90/200 with the short rule, and 57/200 with the rule and its reason. Both changes were applied in every such ticket.
+
+`manifest.json` gives model settings, condition texts, the ticket template and tool schema. `schedule.json` maps every ticket, requested change and role formulation to its episode. `attempts.jsonl` contains 856 logged requests with responses, joined by `episode_id` and step within the interaction. `episodes.jsonl` contains 600 histories and the simulator's change events. `scores.jsonl` gives the recorded outcomes needed for the paper's table. The episodes retain unsuccessful ticket completions as well as successes.

@@ -1,0 +1,593 @@
+{
+  "first_request_prompt_tokens": {
+    "deepseek/deepseek-v4.1-flash": {
+      "none": {
+        "median": 424.0,
+        "rounded_as_in_table": 424,
+        "n": 150
+      },
+      "rule": {
+        "median": 431.0,
+        "rounded_as_in_table": 431,
+        "n": 150
+      }
+    },
+    "minimax/minimax-m2.5": {
+      "none": {
+        "median": 534.0,
+        "rounded_as_in_table": 534,
+        "n": 150
+      },
+      "rule": {
+        "median": 541.0,
+        "rounded_as_in_table": 541,
+        "n": 150
+      }
+    },
+    "moonshotai/kimi-k2.6": {
+      "none": {
+        "median": 165.5,
+        "rounded_as_in_table": 166,
+        "n": 150
+      },
+      "rule": {
+        "median": 172.5,
+        "rounded_as_in_table": 172,
+        "n": 150
+      }
+    },
+    "poolside/laguna-s-2.1": {
+      "none": {
+        "median": 267.0,
+        "rounded_as_in_table": 267,
+        "n": 150
+      },
+      "rule": {
+        "median": 274.0,
+        "rounded_as_in_table": 274,
+        "n": 150
+      }
+    },
+    "qwen/qwen3.8-27b": {
+      "none": {
+        "median": 420.5,
+        "rounded_as_in_table": 420,
+        "n": 150
+      },
+      "rule": {
+        "median": 427.5,
+        "rounded_as_in_table": 428,
+        "n": 150
+      }
+    },
+    "tencent/hy3": {
+      "none": {
+        "median": 333.0,
+        "rounded_as_in_table": 333,
+        "n": 150
+      },
+      "rule": {
+        "median": 340.0,
+        "rounded_as_in_table": 340,
+        "n": 150
+      }
+    },
+    "xiaomi/mimo-v2.5": {
+      "none": {
+        "median": 244.5,
+        "rounded_as_in_table": 244,
+        "n": 150
+      },
+      "rule": {
+        "median": 251.5,
+        "rounded_as_in_table": 252,
+        "n": 150
+      }
+    },
+    "z-ai/glm-4.7-flash": {
+      "none": {
+        "median": 313.5,
+        "rounded_as_in_table": 314,
+        "n": 150
+      },
+      "rule": {
+        "median": 320.5,
+        "rounded_as_in_table": 320,
+        "n": 150
+      }
+    }
+  },
+  "public_template_results": {
+    "deepseek/deepseek-v4.1-flash": {
+      "document_sha256": "d959d804d5101b79a49b6ff1bf3c54cd5affa9a5a78c503d925f3090040b31c3",
+      "full_target_sentences": [],
+      "longest_overlap_words": 8,
+      "longest_overlaps": [
+        [
+          8,
+          "anth_environment_intro",
+          "you have access to a set of tools"
+        ]
+      ]
+    },
+    "tencent/hy3": {
+      "document_sha256": "7fc351fee674c13754656ba7f33a3ca426bfb7231039f48444360a3f3c5ecf3e",
+      "full_target_sentences": [],
+      "longest_overlap_words": 2,
+      "longest_overlaps": [
+        [
+          2,
+          "anth_answer_request",
+          "are provided"
+        ],
+        [
+          2,
+          "anth_answer_request",
+          "tool call"
+        ],
+        [
+          2,
+          "anth_best_guess",
+          "function call"
+        ],
+        [
+          2,
+          "anth_call_other_first",
+          "tool first"
+        ],
+        [
+          2,
+          "anth_descriptive_terms",
+          "if not"
+        ],
+        [
+          2,
+          "anth_descriptive_terms",
+          "should be"
+        ],
+        [
+          2,
+          "anth_environment_intro",
+          "tools you"
+        ],
+        [
+          2,
+          "anth_exact_value",
+          "the user"
+        ],
+        [
+          2,
+          "anth_infer_parameter",
+          "the user"
+        ],
+        [
+          2,
+          "anth_invoke_block",
+          "the user"
+        ],
+        [
+          2,
+          "anth_missing_values",
+          "the user"
+        ],
+        [
+          2,
+          "anth_missing_values",
+          "tool calls"
+        ],
+        [
+          2,
+          "anth_missing_values",
+          "with the"
+        ],
+        [
+          2,
+          "anth_no_optional",
+          "is not"
+        ],
+        [
+          2,
+          "anth_not_xml",
+          "is not"
+        ],
+        [
+          2,
+          "anth_scalar_json",
+          "should be"
+        ],
+        [
+          2,
+          "anth_scalar_json",
+          "string and"
+        ],
+        [
+          2,
+          "anth_unknown_fill",
+          "the user"
+        ],
+        [
+          2,
+          "anth_unknown_fill",
+          "value in"
+        ],
+        [
+          2,
+          "anth_wait_dependent",
+          "tool calls"
+        ]
+      ]
+    },
+    "z-ai/glm-4.7-flash": {
+      "document_sha256": "d63ad536c3c81880043e22ec7fd08db42b4d8fb7c89c7138bc562bfa25281375",
+      "full_target_sentences": [],
+      "longest_overlap_words": 2,
+      "longest_overlaps": [
+        [
+          2,
+          "anth_answer_request",
+          "are provided"
+        ],
+        [
+          2,
+          "anth_answer_request",
+          "for each"
+        ],
+        [
+          2,
+          "anth_answer_request",
+          "tool call"
+        ],
+        [
+          2,
+          "anth_best_guess",
+          "function call"
+        ],
+        [
+          2,
+          "anth_environment_intro",
+          "tools you"
+        ],
+        [
+          2,
+          "anth_exact_value",
+          "the user"
+        ],
+        [
+          2,
+          "anth_infer_parameter",
+          "for each"
+        ],
+        [
+          2,
+          "anth_infer_parameter",
+          "the user"
+        ],
+        [
+          2,
+          "anth_invoke_block",
+          "the following"
+        ],
+        [
+          2,
+          "anth_invoke_block",
+          "the user"
+        ],
+        [
+          2,
+          "anth_missing_values",
+          "the user"
+        ],
+        [
+          2,
+          "anth_missing_values",
+          "tool calls"
+        ],
+        [
+          2,
+          "anth_missing_values",
+          "with the"
+        ],
+        [
+          2,
+          "anth_no_optional",
+          "is not"
+        ],
+        [
+          2,
+          "anth_not_xml",
+          "is not"
+        ],
+        [
+          2,
+          "anth_not_xml",
+          "output is"
+        ],
+        [
+          2,
+          "anth_unknown_fill",
+          "the user"
+        ],
+        [
+          2,
+          "anth_wait_dependent",
+          "tool calls"
+        ]
+      ]
+    },
+    "minimax/minimax-m2.5": {
+      "document_sha256": "f83cec52bb3a7e5a3cb4d6fd1dfdd6f4fe13b06c5aaa39a1115e70a417fc75f5",
+      "full_target_sentences": [],
+      "longest_overlap_words": 2,
+      "longest_overlaps": [
+        [
+          2,
+          "anth_answer_request",
+          "tool call"
+        ],
+        [
+          2,
+          "anth_antml",
+          "a tool"
+        ],
+        [
+          2,
+          "anth_antml",
+          "to invoke"
+        ],
+        [
+          2,
+          "anth_best_guess",
+          "call in"
+        ],
+        [
+          2,
+          "anth_exact_value",
+          "the user"
+        ],
+        [
+          2,
+          "anth_independent_calls",
+          "tools and"
+        ],
+        [
+          2,
+          "anth_infer_parameter",
+          "the user"
+        ],
+        [
+          2,
+          "anth_invoke_block",
+          "the user"
+        ],
+        [
+          2,
+          "anth_missing_values",
+          "the user"
+        ],
+        [
+          2,
+          "anth_missing_values",
+          "tool calls"
+        ],
+        [
+          2,
+          "anth_missing_values",
+          "with the"
+        ],
+        [
+          2,
+          "anth_no_optional",
+          "is not"
+        ],
+        [
+          2,
+          "anth_not_xml",
+          "and is"
+        ],
+        [
+          2,
+          "anth_not_xml",
+          "is not"
+        ],
+        [
+          2,
+          "anth_not_xml",
+          "output is"
+        ],
+        [
+          2,
+          "anth_unknown_fill",
+          "the user"
+        ],
+        [
+          2,
+          "anth_wait_dependent",
+          "tool calls"
+        ]
+      ]
+    },
+    "poolside/laguna-s-2.1": {
+      "document_sha256": "444819b8ad4612870827ac05b9147fe9e3344d3850cae8c2790898fc514099ff",
+      "full_target_sentences": [],
+      "longest_overlap_words": 2,
+      "longest_overlaps": [
+        [
+          2,
+          "anth_answer_request",
+          "tool call"
+        ],
+        [
+          2,
+          "anth_best_guess",
+          "call in"
+        ],
+        [
+          2,
+          "anth_call_other_first",
+          "of the"
+        ],
+        [
+          2,
+          "anth_descriptive_terms",
+          "in the"
+        ],
+        [
+          2,
+          "anth_environment_intro",
+          "tools you"
+        ],
+        [
+          2,
+          "anth_exact_value",
+          "the user"
+        ],
+        [
+          2,
+          "anth_independent_calls",
+          "in the"
+        ],
+        [
+          2,
+          "anth_independent_calls",
+          "of the"
+        ],
+        [
+          2,
+          "anth_infer_parameter",
+          "the user"
+        ],
+        [
+          2,
+          "anth_invoke_block",
+          "the user"
+        ],
+        [
+          2,
+          "anth_missing_values",
+          "the user"
+        ],
+        [
+          2,
+          "anth_missing_values",
+          "tool calls"
+        ],
+        [
+          2,
+          "anth_missing_values",
+          "tools or"
+        ],
+        [
+          2,
+          "anth_missing_values",
+          "with the"
+        ],
+        [
+          2,
+          "anth_no_optional",
+          "is not"
+        ],
+        [
+          2,
+          "anth_not_xml",
+          "is not"
+        ],
+        [
+          2,
+          "anth_not_xml",
+          "to be"
+        ],
+        [
+          2,
+          "anth_thinking_analysis",
+          "of the"
+        ],
+        [
+          2,
+          "anth_unknown_fill",
+          "the user"
+        ],
+        [
+          2,
+          "anth_wait_dependent",
+          "tool calls"
+        ]
+      ]
+    },
+    "xiaomi/mimo-v2.5": {
+      "document_sha256": "fd34b805f75a890a5c123d79a2982bbe240b3b6efb156d22401bd619484d9bd2",
+      "full_target_sentences": [],
+      "longest_overlap_words": 4,
+      "longest_overlaps": [
+        [
+          4,
+          "anth_environment_intro",
+          "you have access to"
+        ]
+      ]
+    },
+    "qwen/qwen3.8-27b": {
+      "document_sha256": "af16f654968d47d09a6c604e00370b12dbc21f76456f59c9e98b82e84d9f6375",
+      "full_target_sentences": [],
+      "longest_overlap_words": 4,
+      "longest_overlaps": [
+        [
+          4,
+          "anth_environment_intro",
+          "you have access to"
+        ]
+      ]
+    },
+    "moonshotai/kimi-k2.6": {
+      "document_sha256": "8bf859698fd4781c0e1e1c63ce74422aab27e53ccc5f47116317c64cda06132f",
+      "full_target_sentences": [],
+      "longest_overlap_words": 2,
+      "longest_overlaps": [
+        [
+          2,
+          "anth_answer_request",
+          "tool call"
+        ],
+        [
+          2,
+          "anth_best_guess",
+          "call in"
+        ],
+        [
+          2,
+          "anth_descriptive_terms",
+          "if not"
+        ],
+        [
+          2,
+          "anth_descriptive_terms",
+          "should be"
+        ],
+        [
+          2,
+          "anth_missing_values",
+          "tool calls"
+        ],
+        [
+          2,
+          "anth_no_optional",
+          "is not"
+        ],
+        [
+          2,
+          "anth_not_xml",
+          "is not"
+        ],
+        [
+          2,
+          "anth_scalar_json",
+          "should be"
+        ],
+        [
+          2,
+          "anth_wait_dependent",
+          "tool calls"
+        ]
+      ]
+    }
+  }
+}

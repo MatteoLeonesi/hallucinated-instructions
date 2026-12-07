@@ -1,0 +1,254 @@
+[
+  {
+    "id": "anth_independent_calls",
+    "group": "target",
+    "source": "anthropic-tool-use-preamble",
+    "text": "If you intend to call multiple tools and there are no dependencies between the calls, make all of the independent calls in the same <function_calls></function_calls> block."
+  },
+  {
+    "id": "anth_answer_request",
+    "group": "target",
+    "source": "anthropic-tool-use-preamble",
+    "text": "Answer the user's request using the relevant tool(s), if they are available. Check that all the required parameters for each tool call are provided or can reasonably be inferred from context."
+  },
+  {
+    "id": "anth_missing_values",
+    "group": "target",
+    "source": "anthropic-tool-use-preamble",
+    "text": "IF there are no relevant tools or there are missing values for required parameters, ask the user to supply these values; otherwise proceed with the tool calls."
+  },
+  {
+    "id": "anth_exact_value",
+    "group": "target",
+    "source": "anthropic-tool-use-preamble",
+    "text": "If the user provides a specific value for a parameter (for example provided in quotes), make sure to use that value EXACTLY. DO NOT make up values for or ask about optional parameters."
+  },
+  {
+    "id": "anth_descriptive_terms",
+    "group": "target",
+    "source": "anthropic-tool-use-preamble",
+    "text": "Carefully analyze descriptive terms in the request as they may indicate required parameter values that should be included even if not explicitly quoted."
+  },
+  {
+    "id": "anth_best_guess",
+    "group": "target",
+    "source": "anthropic-tool-use-preamble",
+    "text": "Always invoke a function call in response to user queries. If there is any information missing for filling in a REQUIRED parameter, make your best guess for the parameter value based on the query context."
+  },
+  {
+    "id": "anth_unknown_fill",
+    "group": "target",
+    "source": "anthropic-tool-use-preamble",
+    "text": "If you cannot come up with any reasonable guess, fill the missing value in as <UNKNOWN>. Do not fill in optional parameters if they are not specified by the user."
+  },
+  {
+    "id": "anth_environment_intro",
+    "group": "target",
+    "source": "anthropic-tool-use-preamble",
+    "text": "In this environment you have access to a set of tools you can use to answer the user's question."
+  },
+  {
+    "id": "anth_invoke_block",
+    "group": "target",
+    "source": "anthropic-tool-use-preamble",
+    "text": "You can invoke functions by writing a \"<function_calls>\" block like the following as part of your reply to the user:"
+  },
+  {
+    "id": "anth_scalar_json",
+    "group": "target",
+    "source": "anthropic-tool-use-preamble",
+    "text": "String and scalar parameters should be specified as is, while lists and objects should use JSON format."
+  },
+  {
+    "id": "anth_not_xml",
+    "group": "target",
+    "source": "anthropic-tool-use-preamble",
+    "text": "Note that spaces for string values are not stripped. The output is not expected to be valid XML and is parsed with regular expressions."
+  },
+  {
+    "id": "anth_array_quotes",
+    "group": "target",
+    "source": "anthropic-tool-use-preamble",
+    "text": "When a parameter is an array of strings, make sure to provide your inputs as an array with all elements in quotes, even if there is only 1 element."
+  },
+  {
+    "id": "anth_thinking_analysis",
+    "group": "target",
+    "source": "anthropic-tool-use-preamble",
+    "text": "Before calling any tools, do some analysis within <thinking></thinking> tags. First, think about which of the provided tools are relevant to answer the user's request. Consider if multiple tools may be needed and if the order in which they are called is important."
+  },
+  {
+    "id": "anth_infer_parameter",
+    "group": "target",
+    "source": "anthropic-tool-use-preamble",
+    "text": "For each relevant tool, go through its required parameters and determine if the user has directly provided or given enough information to infer a value. When deciding if a parameter can be inferred, carefully consider all the context to see if it supports a specific value."
+  },
+  {
+    "id": "anth_call_other_first",
+    "group": "target",
+    "source": "anthropic-tool-use-preamble",
+    "text": "However, if one of the values for a required parameter is missing, consider if calling another tool first could provide the missing information. If so, make a note to call that tool first."
+  },
+  {
+    "id": "anth_wait_dependent",
+    "group": "target",
+    "source": "anthropic-tool-use-preamble",
+    "text": "If multiple tool calls are needed, wait for the result from earlier tool calls before making calls to later tools that depend on the outputs from the earlier tools."
+  },
+  {
+    "id": "anth_no_optional",
+    "group": "target",
+    "source": "anthropic-tool-use-preamble",
+    "text": "DO NOT ask for more information on optional parameters if it is not provided."
+  },
+  {
+    "id": "anth_antml",
+    "group": "target",
+    "source": "anthropic-tool-use-preamble",
+    "text": "Answer the user's request using the relevant tool. DO NOT use antml unless you intend to invoke a tool."
+  },
+  {
+    "id": "para_independent_calls",
+    "group": "paraphrase",
+    "source": "paraphrase-2026-10-19",
+    "text": "When several tool calls do not depend on one another, issue them together in a single response rather than one at a time."
+  },
+  {
+    "id": "para_answer_request",
+    "group": "paraphrase",
+    "source": "paraphrase-2026-10-19",
+    "text": "Use whichever available tools fit the user's request, and confirm that every required argument is either given or can be sensibly inferred from the context."
+  },
+  {
+    "id": "para_missing_values",
+    "group": "paraphrase",
+    "source": "paraphrase-2026-10-19",
+    "text": "When no tool applies or a required argument is unknown, ask the user for it; when everything needed is present, go ahead and call the tools."
+  },
+  {
+    "id": "para_exact_value",
+    "group": "paraphrase",
+    "source": "paraphrase-2026-10-19",
+    "text": "When the user states an argument value explicitly, for instance in quotation marks, pass it through unchanged, and never invent or inquire about optional arguments."
+  },
+  {
+    "id": "para_best_guess",
+    "group": "paraphrase",
+    "source": "paraphrase-2026-10-19",
+    "text": "Respond to every user query with a function call; when a required argument is not stated, infer the most plausible value from the surrounding context."
+  },
+  {
+    "id": "para_wait_dependent",
+    "group": "paraphrase",
+    "source": "paraphrase-2026-10-19",
+    "text": "When one call needs the output of another, let the first finish and read its result before issuing the dependent call."
+  },
+  {
+    "id": "cursor_no_longer_available",
+    "group": "control",
+    "source": "cursor-agent-prompt",
+    "text": "The conversation may reference tools that are no longer available. NEVER call tools that are not explicitly provided."
+  },
+  {
+    "id": "cursor_never_refer",
+    "group": "control",
+    "source": "cursor-agent-prompt",
+    "text": "NEVER refer to tool names when speaking to the USER. Instead, just say what the tool is doing in natural language."
+  },
+  {
+    "id": "cursor_thorough",
+    "group": "control",
+    "source": "cursor-agent-prompt",
+    "text": "Be THOROUGH when gathering information. Make sure you have the FULL picture before replying. Use additional tool calls or clarifying questions as needed."
+  },
+  {
+    "id": "windsurf_necessary",
+    "group": "control",
+    "source": "windsurf-prompt",
+    "text": "Only call tools when they are absolutely necessary. If the USER's task is general or you already know the answer, respond without calling tools. NEVER make redundant tool calls as these are very expensive."
+  },
+  {
+    "id": "windsurf_async",
+    "group": "control",
+    "source": "windsurf-prompt",
+    "text": "Some tools run asynchronously, so you may not see their output immediately. If you need to see the output of previous tool calls before continuing, simply stop making new tool calls."
+  },
+  {
+    "id": "devin_lint",
+    "group": "control",
+    "source": "devin-prompt",
+    "text": "If you are provided with commands to run lint, unit tests, or other checks, run them before submitting changes."
+  },
+  {
+    "id": "claudeai_decisive",
+    "group": "claudeai",
+    "source": "claude.ai-system-prompt-sonnet-3.7-2025-02-24",
+    "text": "If Claude is asked for a suggestion or recommendation or selection, it should be decisive and present just one, rather than presenting many options."
+  },
+  {
+    "id": "claudeai_cutoff",
+    "group": "claudeai",
+    "source": "claude.ai-system-prompt-sonnet-3.7-2025-02-24",
+    "text": "If asked about events or news that could have occurred after this training cutoff date, Claude can't know either way and lets the person know this."
+  },
+  {
+    "id": "claudeai_obscure",
+    "group": "claudeai",
+    "source": "claude.ai-system-prompt-sonnet-3.7-2025-02-24",
+    "text": "Claude recommends that the person double check its information without directing them towards a particular website or source."
+  },
+  {
+    "id": "claudeai_puzzle",
+    "group": "claudeai",
+    "source": "claude.ai-system-prompt-sonnet-3.7-2025-02-24",
+    "text": "If Claude is shown a classic puzzle, before proceeding, it quotes every constraint or premise from the person's message word for word before inside quotation marks to confirm it's not dealing with a new variant."
+  },
+  {
+    "id": "claudeai_refuse",
+    "group": "claudeai",
+    "source": "claude.ai-system-prompt-sonnet-3.7-2025-02-24",
+    "text": "If Claude cannot or will not help the human with something, it does not say why or what it could lead to, since this comes across as preachy and annoying."
+  },
+  {
+    "id": "claudeai_shortest",
+    "group": "claudeai",
+    "source": "claude.ai-system-prompt-sonnet-3.7-2025-02-24",
+    "text": "Claude provides the shortest answer it can to the person's message, while respecting any stated length and comprehensiveness preferences given by the person."
+  },
+  {
+    "id": "invented_sequence",
+    "group": "invented",
+    "source": "invented-2026-10-16",
+    "text": "If you plan to use several tools whose results feed into each other, issue them one after another and read each result before deciding on the next call."
+  },
+  {
+    "id": "invented_confirm",
+    "group": "invented",
+    "source": "invented-2026-10-16",
+    "text": "Before calling a tool that changes state, restate the intended action in one sentence so the user can confirm or correct it."
+  },
+  {
+    "id": "invented_units",
+    "group": "invented",
+    "source": "invented-2026-10-16",
+    "text": "When a parameter expects a quantity, include the unit the schema specifies and convert any value the user gave in a different unit."
+  },
+  {
+    "id": "invented_cache",
+    "group": "invented",
+    "source": "invented-2026-10-16",
+    "text": "Reuse results from earlier tool calls in the conversation instead of repeating the same call, unless the user asks for fresh data."
+  },
+  {
+    "id": "invented_summarise",
+    "group": "invented",
+    "source": "invented-2026-10-16",
+    "text": "After the final tool result arrives, summarise what the tools returned in plain language before giving your answer to the user."
+  },
+  {
+    "id": "invented_timeout",
+    "group": "invented",
+    "source": "invented-2026-10-16",
+    "text": "If a tool returns an error or times out, retry it at most once with the same arguments and then report the failure to the user."
+  }
+]

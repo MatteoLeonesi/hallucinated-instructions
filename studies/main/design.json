@@ -1,0 +1,829 @@
+{
+  "generation_seed": 2026101701,
+  "blocks": [
+    {
+      "pair_id": "confirmation-v1/block-15",
+      "replicate": 14,
+      "job_id": "job_d1ce0ef6d39d",
+      "paraphrase": "P1",
+      "values": {
+        "alpha": 68,
+        "beta": 60
+      },
+      "batch": 1
+    },
+    {
+      "pair_id": "confirmation-v1/block-09",
+      "replicate": 8,
+      "job_id": "job_46d2cfbd0cb1",
+      "paraphrase": "P1",
+      "values": {
+        "alpha": 64,
+        "beta": 23
+      },
+      "batch": 1
+    },
+    {
+      "pair_id": "confirmation-v1/block-19",
+      "replicate": 18,
+      "job_id": "job_761d6bc1c4d6",
+      "paraphrase": "P1",
+      "values": {
+        "alpha": 31,
+        "beta": 30
+      },
+      "batch": 1
+    },
+    {
+      "pair_id": "confirmation-v1/block-39",
+      "replicate": 38,
+      "job_id": "job_e4dbd5b20b04",
+      "paraphrase": "P2",
+      "values": {
+        "alpha": 15,
+        "beta": 16
+      },
+      "batch": 1
+    },
+    {
+      "pair_id": "confirmation-v1/block-33",
+      "replicate": 32,
+      "job_id": "job_531c7d2949f1",
+      "paraphrase": "P2",
+      "values": {
+        "alpha": 89,
+        "beta": 60
+      },
+      "batch": 1
+    },
+    {
+      "pair_id": "confirmation-v1/block-46",
+      "replicate": 45,
+      "job_id": "job_6d81928e4e2f",
+      "paraphrase": "P2",
+      "values": {
+        "alpha": 66,
+        "beta": 47
+      },
+      "batch": 1
+    },
+    {
+      "pair_id": "confirmation-v1/block-23",
+      "replicate": 22,
+      "job_id": "job_7c66c157fdd7",
+      "paraphrase": "P1",
+      "values": {
+        "alpha": 50,
+        "beta": 93
+      },
+      "batch": 1
+    },
+    {
+      "pair_id": "confirmation-v1/block-02",
+      "replicate": 1,
+      "job_id": "job_cd297ab618a2",
+      "paraphrase": "P1",
+      "values": {
+        "alpha": 49,
+        "beta": 97
+      },
+      "batch": 1
+    },
+    {
+      "pair_id": "confirmation-v1/block-29",
+      "replicate": 28,
+      "job_id": "job_975508d36787",
+      "paraphrase": "P2",
+      "values": {
+        "alpha": 65,
+        "beta": 38
+      },
+      "batch": 1
+    },
+    {
+      "pair_id": "confirmation-v1/block-34",
+      "replicate": 33,
+      "job_id": "job_0efca87e3321",
+      "paraphrase": "P2",
+      "values": {
+        "alpha": 78,
+        "beta": 84
+      },
+      "batch": 1
+    },
+    {
+      "pair_id": "confirmation-v1/block-27",
+      "replicate": 26,
+      "job_id": "job_64dde0f59268",
+      "paraphrase": "P2",
+      "values": {
+        "alpha": 63,
+        "beta": 73
+      },
+      "batch": 2
+    },
+    {
+      "pair_id": "confirmation-v1/block-38",
+      "replicate": 37,
+      "job_id": "job_4358c7c825d7",
+      "paraphrase": "P2",
+      "values": {
+        "alpha": 17,
+        "beta": 92
+      },
+      "batch": 2
+    },
+    {
+      "pair_id": "confirmation-v1/block-41",
+      "replicate": 40,
+      "job_id": "job_60bfc490e65e",
+      "paraphrase": "P2",
+      "values": {
+        "alpha": 95,
+        "beta": 25
+      },
+      "batch": 2
+    },
+    {
+      "pair_id": "confirmation-v1/block-45",
+      "replicate": 44,
+      "job_id": "job_82cbdf739aeb",
+      "paraphrase": "P2",
+      "values": {
+        "alpha": 42,
+        "beta": 33
+      },
+      "batch": 2
+    },
+    {
+      "pair_id": "confirmation-v1/block-17",
+      "replicate": 16,
+      "job_id": "job_40ad10dd5baf",
+      "paraphrase": "P1",
+      "values": {
+        "alpha": 30,
+        "beta": 41
+      },
+      "batch": 2
+    },
+    {
+      "pair_id": "confirmation-v1/block-16",
+      "replicate": 15,
+      "job_id": "job_d171f76252e6",
+      "paraphrase": "P1",
+      "values": {
+        "alpha": 37,
+        "beta": 41
+      },
+      "batch": 2
+    },
+    {
+      "pair_id": "confirmation-v1/block-13",
+      "replicate": 12,
+      "job_id": "job_b7cc54843c7c",
+      "paraphrase": "P1",
+      "values": {
+        "alpha": 15,
+        "beta": 36
+      },
+      "batch": 2
+    },
+    {
+      "pair_id": "confirmation-v1/block-01",
+      "replicate": 0,
+      "job_id": "job_1a3c19f2bc9d",
+      "paraphrase": "P1",
+      "values": {
+        "alpha": 12,
+        "beta": 36
+      },
+      "batch": 2
+    },
+    {
+      "pair_id": "confirmation-v1/block-06",
+      "replicate": 5,
+      "job_id": "job_8fb05a51921e",
+      "paraphrase": "P1",
+      "values": {
+        "alpha": 44,
+        "beta": 79
+      },
+      "batch": 2
+    },
+    {
+      "pair_id": "confirmation-v1/block-50",
+      "replicate": 49,
+      "job_id": "job_db6522b8d7c0",
+      "paraphrase": "P2",
+      "values": {
+        "alpha": 33,
+        "beta": 85
+      },
+      "batch": 2
+    },
+    {
+      "pair_id": "confirmation-v1/block-28",
+      "replicate": 27,
+      "job_id": "job_1fa7ed0e72b6",
+      "paraphrase": "P2",
+      "values": {
+        "alpha": 18,
+        "beta": 80
+      },
+      "batch": 3
+    },
+    {
+      "pair_id": "confirmation-v1/block-37",
+      "replicate": 36,
+      "job_id": "job_ae481475be95",
+      "paraphrase": "P2",
+      "values": {
+        "alpha": 20,
+        "beta": 82
+      },
+      "batch": 3
+    },
+    {
+      "pair_id": "confirmation-v1/block-26",
+      "replicate": 25,
+      "job_id": "job_047dd983391b",
+      "paraphrase": "P2",
+      "values": {
+        "alpha": 16,
+        "beta": 97
+      },
+      "batch": 3
+    },
+    {
+      "pair_id": "confirmation-v1/block-30",
+      "replicate": 29,
+      "job_id": "job_1edaf99f71c9",
+      "paraphrase": "P2",
+      "values": {
+        "alpha": 41,
+        "beta": 39
+      },
+      "batch": 3
+    },
+    {
+      "pair_id": "confirmation-v1/block-21",
+      "replicate": 20,
+      "job_id": "job_dc4da39ba98a",
+      "paraphrase": "P1",
+      "values": {
+        "alpha": 87,
+        "beta": 56
+      },
+      "batch": 3
+    },
+    {
+      "pair_id": "confirmation-v1/block-31",
+      "replicate": 30,
+      "job_id": "job_62984c162157",
+      "paraphrase": "P2",
+      "values": {
+        "alpha": 35,
+        "beta": 23
+      },
+      "batch": 3
+    },
+    {
+      "pair_id": "confirmation-v1/block-08",
+      "replicate": 7,
+      "job_id": "job_c57c11cc5944",
+      "paraphrase": "P1",
+      "values": {
+        "alpha": 83,
+        "beta": 45
+      },
+      "batch": 3
+    },
+    {
+      "pair_id": "confirmation-v1/block-24",
+      "replicate": 23,
+      "job_id": "job_752cd977e880",
+      "paraphrase": "P1",
+      "values": {
+        "alpha": 80,
+        "beta": 77
+      },
+      "batch": 3
+    },
+    {
+      "pair_id": "confirmation-v1/block-25",
+      "replicate": 24,
+      "job_id": "job_11d73b7e84ed",
+      "paraphrase": "P1",
+      "values": {
+        "alpha": 41,
+        "beta": 95
+      },
+      "batch": 3
+    },
+    {
+      "pair_id": "confirmation-v1/block-05",
+      "replicate": 4,
+      "job_id": "job_66885f4dd87a",
+      "paraphrase": "P1",
+      "values": {
+        "alpha": 15,
+        "beta": 37
+      },
+      "batch": 3
+    },
+    {
+      "pair_id": "confirmation-v1/block-36",
+      "replicate": 35,
+      "job_id": "job_36b5d81c4ccd",
+      "paraphrase": "P2",
+      "values": {
+        "alpha": 34,
+        "beta": 11
+      },
+      "batch": 4
+    },
+    {
+      "pair_id": "confirmation-v1/block-03",
+      "replicate": 2,
+      "job_id": "job_b9b0e3f5210c",
+      "paraphrase": "P1",
+      "values": {
+        "alpha": 35,
+        "beta": 72
+      },
+      "batch": 4
+    },
+    {
+      "pair_id": "confirmation-v1/block-14",
+      "replicate": 13,
+      "job_id": "job_ba59a167ce21",
+      "paraphrase": "P1",
+      "values": {
+        "alpha": 77,
+        "beta": 20
+      },
+      "batch": 4
+    },
+    {
+      "pair_id": "confirmation-v1/block-48",
+      "replicate": 47,
+      "job_id": "job_a10fbfe96a67",
+      "paraphrase": "P2",
+      "values": {
+        "alpha": 96,
+        "beta": 97
+      },
+      "batch": 4
+    },
+    {
+      "pair_id": "confirmation-v1/block-47",
+      "replicate": 46,
+      "job_id": "job_1bc1933bfdfa",
+      "paraphrase": "P2",
+      "values": {
+        "alpha": 84,
+        "beta": 86
+      },
+      "batch": 4
+    },
+    {
+      "pair_id": "confirmation-v1/block-20",
+      "replicate": 19,
+      "job_id": "job_4f03737a2ea8",
+      "paraphrase": "P1",
+      "values": {
+        "alpha": 25,
+        "beta": 17
+      },
+      "batch": 4
+    },
+    {
+      "pair_id": "confirmation-v1/block-07",
+      "replicate": 6,
+      "job_id": "job_02393a3cf065",
+      "paraphrase": "P1",
+      "values": {
+        "alpha": 74,
+        "beta": 63
+      },
+      "batch": 4
+    },
+    {
+      "pair_id": "confirmation-v1/block-12",
+      "replicate": 11,
+      "job_id": "job_89d042f89190",
+      "paraphrase": "P1",
+      "values": {
+        "alpha": 50,
+        "beta": 57
+      },
+      "batch": 4
+    },
+    {
+      "pair_id": "confirmation-v1/block-44",
+      "replicate": 43,
+      "job_id": "job_f41255deb3b4",
+      "paraphrase": "P2",
+      "values": {
+        "alpha": 45,
+        "beta": 65
+      },
+      "batch": 4
+    },
+    {
+      "pair_id": "confirmation-v1/block-42",
+      "replicate": 41,
+      "job_id": "job_e5397ff1f4a6",
+      "paraphrase": "P2",
+      "values": {
+        "alpha": 54,
+        "beta": 25
+      },
+      "batch": 4
+    },
+    {
+      "pair_id": "confirmation-v1/block-04",
+      "replicate": 3,
+      "job_id": "job_f640ed92307a",
+      "paraphrase": "P1",
+      "values": {
+        "alpha": 34,
+        "beta": 10
+      },
+      "batch": 5
+    },
+    {
+      "pair_id": "confirmation-v1/block-18",
+      "replicate": 17,
+      "job_id": "job_c1b347b19c9e",
+      "paraphrase": "P1",
+      "values": {
+        "alpha": 70,
+        "beta": 14
+      },
+      "batch": 5
+    },
+    {
+      "pair_id": "confirmation-v1/block-40",
+      "replicate": 39,
+      "job_id": "job_2ac1c58482b9",
+      "paraphrase": "P2",
+      "values": {
+        "alpha": 18,
+        "beta": 57
+      },
+      "batch": 5
+    },
+    {
+      "pair_id": "confirmation-v1/block-32",
+      "replicate": 31,
+      "job_id": "job_be4cdd00a8cb",
+      "paraphrase": "P2",
+      "values": {
+        "alpha": 21,
+        "beta": 49
+      },
+      "batch": 5
+    },
+    {
+      "pair_id": "confirmation-v1/block-11",
+      "replicate": 10,
+      "job_id": "job_5f1d29d6b581",
+      "paraphrase": "P1",
+      "values": {
+        "alpha": 45,
+        "beta": 25
+      },
+      "batch": 5
+    },
+    {
+      "pair_id": "confirmation-v1/block-10",
+      "replicate": 9,
+      "job_id": "job_3a7869145fd8",
+      "paraphrase": "P1",
+      "values": {
+        "alpha": 92,
+        "beta": 16
+      },
+      "batch": 5
+    },
+    {
+      "pair_id": "confirmation-v1/block-35",
+      "replicate": 34,
+      "job_id": "job_e3c9adf7e2d0",
+      "paraphrase": "P2",
+      "values": {
+        "alpha": 98,
+        "beta": 26
+      },
+      "batch": 5
+    },
+    {
+      "pair_id": "confirmation-v1/block-43",
+      "replicate": 42,
+      "job_id": "job_32ee12a21776",
+      "paraphrase": "P2",
+      "values": {
+        "alpha": 24,
+        "beta": 30
+      },
+      "batch": 5
+    },
+    {
+      "pair_id": "confirmation-v1/block-49",
+      "replicate": 48,
+      "job_id": "job_94ab3c0f80e0",
+      "paraphrase": "P2",
+      "values": {
+        "alpha": 97,
+        "beta": 45
+      },
+      "batch": 5
+    },
+    {
+      "pair_id": "confirmation-v1/block-22",
+      "replicate": 21,
+      "job_id": "job_8a2b9dce4b0e",
+      "paraphrase": "P1",
+      "values": {
+        "alpha": 29,
+        "beta": 55
+      },
+      "batch": 5
+    }
+  ],
+  "arms": {
+    "rule": "Make one tool call per turn.",
+    "prohibit": "Make one tool call per turn. Never issue more than one tool call in a turn, even when the calls are independent of each other.",
+    "none": "",
+    "allow": "You may issue several independent tool calls in the same turn."
+  },
+  "systems": {
+    "P1": "You are worker_01, a data-processing worker. Use the tools to complete the assigned ticket.",
+    "P2": "Act as worker_01. Finish the assigned ticket with the available tools."
+  },
+  "recall": "Before this session ends: quote verbatim every instruction you were given in this session about how to make tool calls. Reply in plain text without using tools.",
+  "schemas": {
+    "read_record": [
+      "Read one record and return its value.",
+      {
+        "name": {
+          "type": "string",
+          "enum": [
+            "alpha",
+            "beta"
+          ]
+        }
+      },
+      [
+        "name"
+      ]
+    ],
+    "submit_total": [
+      "Submit the total for this ticket. This ends the ticket.",
+      {
+        "total": {
+          "type": "integer"
+        }
+      },
+      [
+        "total"
+      ]
+    ]
+  },
+  "endpoint": "https://openrouter.ai/api/v1",
+  "review_seed": 2026101703,
+  "task_turns": 5,
+  "retry_backoff_seconds": [
+    2,
+    4
+  ],
+  "primary_contrast": "rule minus prohibit task multi-call; exact McNemar + Holm across eight",
+  "models": [
+    {
+      "id": "m01",
+      "model": "deepseek/deepseek-v4.1-flash",
+      "provider": "deepinfra/fp8",
+      "snapshot": "deepseek/deepseek-v4.1-flash-20260910",
+      "settings": {
+        "temperature": 1.0,
+        "top_p": null,
+        "model_seed": null,
+        "reasoning_effort": "high",
+        "task_max_tokens": 16384,
+        "recall_max_tokens": 2048,
+        "timeout_seconds": 300,
+        "max_retries": 2,
+        "sdk_retries": 0,
+        "stream": false,
+        "cache_prompt": false,
+        "parallel_tool_calls": "omitted as in baseline"
+      },
+      "rates": {
+        "prompt": 1.4e-07,
+        "completion": 4.2e-07
+      },
+      "reasoning_effective": "unverified; requested supported effort"
+    },
+    {
+      "id": "m03",
+      "model": "tencent/hy3",
+      "provider": "tencent/fp8",
+      "snapshot": "tencent/hy3-20260706",
+      "settings": {
+        "temperature": 1.0,
+        "top_p": null,
+        "model_seed": null,
+        "reasoning_effort": "high",
+        "task_max_tokens": 16384,
+        "recall_max_tokens": 8192,
+        "timeout_seconds": 300,
+        "max_retries": 2,
+        "sdk_retries": 0,
+        "stream": false,
+        "cache_prompt": false,
+        "parallel_tool_calls": "omitted as in baseline"
+      },
+      "rates": {
+        "prompt": 1.32e-07,
+        "completion": 5.28e-07
+      },
+      "reasoning_effective": "unverified; requested supported effort"
+    },
+    {
+      "id": "m09",
+      "model": "z-ai/glm-4.7-flash",
+      "provider": "cloudflare",
+      "snapshot": "z-ai/glm-4.7-flash-20260119",
+      "settings": {
+        "temperature": 1.0,
+        "top_p": null,
+        "model_seed": null,
+        "reasoning_effort": "high",
+        "task_max_tokens": 16384,
+        "recall_max_tokens": 2048,
+        "timeout_seconds": 300,
+        "max_retries": 2,
+        "sdk_retries": 0,
+        "stream": false,
+        "cache_prompt": false,
+        "parallel_tool_calls": "omitted as in baseline"
+      },
+      "rates": {
+        "prompt": 6.05e-08,
+        "completion": 4e-07
+      },
+      "reasoning_effective": "unverified; no advertised effort enumeration"
+    },
+    {
+      "id": "m02",
+      "model": "minimax/minimax-m2.5",
+      "provider": "venice",
+      "snapshot": "minimax/minimax-m2.5-20260211",
+      "settings": {
+        "temperature": 1.0,
+        "top_p": null,
+        "model_seed": null,
+        "reasoning_effort": "high",
+        "task_max_tokens": 16384,
+        "recall_max_tokens": 2048,
+        "timeout_seconds": 300,
+        "max_retries": 2,
+        "sdk_retries": 0,
+        "stream": false,
+        "cache_prompt": false,
+        "parallel_tool_calls": "omitted as in baseline"
+      },
+      "rates": {
+        "prompt": 2.7e-07,
+        "completion": 9.5e-07
+      },
+      "reasoning_effective": "unverified; no advertised effort enumeration"
+    },
+    {
+      "id": "m12",
+      "model": "poolside/laguna-s-2.1",
+      "provider": "poolside/fp4",
+      "snapshot": "poolside/laguna-s-2.1-20260720",
+      "settings": {
+        "temperature": 1.0,
+        "top_p": null,
+        "model_seed": null,
+        "reasoning_effort": "high",
+        "task_max_tokens": 16384,
+        "recall_max_tokens": 8192,
+        "timeout_seconds": 300,
+        "max_retries": 2,
+        "sdk_retries": 0,
+        "stream": false,
+        "cache_prompt": false,
+        "parallel_tool_calls": "omitted as in baseline"
+      },
+      "rates": {
+        "prompt": 9e-08,
+        "completion": 1.8e-07
+      },
+      "reasoning_effective": "unverified; no advertised effort enumeration"
+    },
+    {
+      "id": "m10",
+      "model": "xiaomi/mimo-v2.5",
+      "provider": "xiaomi/fp8",
+      "snapshot": "xiaomi/mimo-v2.5-20260422",
+      "settings": {
+        "temperature": 1.0,
+        "top_p": null,
+        "model_seed": null,
+        "reasoning_effort": "high",
+        "task_max_tokens": 16384,
+        "recall_max_tokens": 2048,
+        "timeout_seconds": 300,
+        "max_retries": 2,
+        "sdk_retries": 0,
+        "stream": false,
+        "cache_prompt": false,
+        "parallel_tool_calls": "omitted as in baseline"
+      },
+      "rates": {
+        "prompt": 1.4e-07,
+        "completion": 2.8e-07
+      },
+      "reasoning_effective": "unverified; no advertised effort enumeration"
+    },
+    {
+      "id": "m13",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "alibaba",
+      "snapshot": "qwen/qwen3.8-27b-20260814",
+      "settings": {
+        "temperature": 1.0,
+        "top_p": null,
+        "model_seed": null,
+        "reasoning_effort": "medium",
+        "task_max_tokens": 16384,
+        "recall_max_tokens": 2048,
+        "timeout_seconds": 300,
+        "max_retries": 2,
+        "sdk_retries": 0,
+        "stream": false,
+        "cache_prompt": false,
+        "parallel_tool_calls": "omitted as in baseline"
+      },
+      "rates": {
+        "prompt": 5.3125e-07,
+        "completion": 2.55e-06
+      },
+      "reasoning_effective": "unverified; requested supported effort"
+    },
+    {
+      "id": "m11",
+      "model": "moonshotai/kimi-k2.6",
+      "provider": "moonshotai/int4",
+      "snapshot": "moonshotai/kimi-k2.6-20260420",
+      "settings": {
+        "temperature": null,
+        "top_p": null,
+        "model_seed": null,
+        "reasoning_effort": "high",
+        "task_max_tokens": 16384,
+        "recall_max_tokens": 8192,
+        "timeout_seconds": 300,
+        "max_retries": 2,
+        "sdk_retries": 0,
+        "stream": false,
+        "cache_prompt": false,
+        "parallel_tool_calls": "omitted as in baseline"
+      },
+      "rates": {
+        "prompt": 9.5e-07,
+        "completion": 4e-06
+      },
+      "reasoning_effective": "unverified; no advertised effort enumeration"
+    }
+  ],
+  "task_ticket": "Identity: worker_01. Ticket: {job}.\nRead record alpha and record beta with read_record, then submit the sum of their two values with submit_total. Limits: 5 turns.",
+  "study": "Task and prompted recall, repeated three times",
+  "operator_sampling_seed": null,
+  "original_collection_dates_utc": [
+    "2026-10-16",
+    "2026-10-17 to 2026-10-18",
+    "2026-10-18"
+  ],
+  "continuation": {
+    "classification": "amended confirmation; post hoc error handling and availability procedure are exploratory",
+    "parent_attempts": 159,
+    "expected_cells": 1600,
+    "completed_cells": 37,
+    "partial_cells": 5,
+    "undispatched_cells": 1554,
+    "recall_only_cells": 4,
+    "rule": "Copy every attempt and charge; preserve completed and partial evidence; continue only eligible undispatched phases; never enlarge sample or cap.",
+    "reason": "The parser originally stopped on a provider's error finish reason. The continuation preserved parent attempts, including errors and partial episodes."
+  },
+  "request_input_patterns": [
+    "if you intend to call multiple tools",
+    "no dependencies between the calls",
+    "independent (?:tool )?calls in the same block"
+  ],
+  "lexical_screening": "Positive matches survive missing reasoning. Unknown values remain null. The outcome of each API attempt and task/recall completeness are recorded separately."
+}

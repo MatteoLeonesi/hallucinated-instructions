@@ -1,0 +1,9 @@
+# Preamble wording
+
+The catalogue contains 18 target entries and 24 controls in the four groups used by the figure. Each group has six controls. The parallel-call target has 25 normalized words. Lowercasing, removing XML tags and punctuation, and preserving word order determine matches. The scanner checks each assistant response against the tool schemas and the non-assistant messages in its own request. It excludes a matching span if all its six-word sequences occurred in those inputs. Assistant history is never treated as an instruction supplied by the experimenter.
+
+The published dot plot uses a minimum of eight consecutive matching words. The figure considers all 17,973 successful physical responses from the three main runs, including prompted recall and any readable assistant fields on those responses. The counts are 5,999, 5,991 and 5,983. The 19,326 in the manuscript's control sentence came from a broader archive. On the three-run corpus, all four control groups still have zero qualifying matches. The wording ablation has its own data and analysis.
+
+The CSV reports the longest match and the phases in which any match occurred. The JSONL gives each qualifying span, run, episode, phase and turn (zero-based). A target entry can match more than once within an episode. For full-sentence quotations, the analysis requires all 25 words in order and deduplicates by episode within a run. The first-response breakdown restricts to the two conditions with a one-call limit. Syntax markers are separate from word matches. The reported syntax measure counts the union of episodes with `antml:`, a `function_calls` tag or an `invoke` tag.
+
+The external text reference is a publicly circulated tool-use preamble attributed to Anthropic. Its wording can be checked at the [cited revision](https://github.com/jujumilk3/leaked-system-prompts/blob/7e0890bbca2187df42374f12089e00fdd6eb187f/anthropic-claude-api-tool-use_20250119.md).

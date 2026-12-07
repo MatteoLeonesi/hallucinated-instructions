@@ -1,0 +1,40 @@
+{
+  "expected_cells": 1600,
+  "unique_cells": 1600,
+  "cells_with_records": 1600,
+  "cell_statuses": {
+    "finished": 1593,
+    "incomplete": 7
+  },
+  "task_statuses": {
+    "complete": 1593,
+    "provider_error": 1,
+    "interrupted": 6
+  },
+  "recall_statuses": {
+    "complete": 1586,
+    "not_attempted": 1,
+    "truncated": 7,
+    "pending": 6
+  },
+  "physical_attempt_statuses": {
+    "response": 5983,
+    "http_failure": 2
+  },
+  "http_error_statuses": {
+    "520": 1,
+    "400": 1
+  },
+  "task_truncations": 0,
+  "recall_truncations": 7,
+  "charged_usd": 1.937479624,
+  "accounted_usd": 2.024840944,
+  "reserved_or_unknown_usd": 0.08736132,
+  "physical_attempts": 5985,
+  "input_audit": {
+    "initial_requests": 1600,
+    "physical_attempts": 5985,
+    "matches": [],
+    "scope": "External non-assistant messages and tool definitions on every attempt, and complete initial task requests. Same packaged inputs and patterns as the offline verification script."
+  }
+}

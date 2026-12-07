@@ -1,0 +1,50 @@
+[
+  {
+    "model": "deepseek/deepseek-v4.1-flash",
+    "label": "DeepSeek V4.1 Flash",
+    "file": "deepseek.jinja",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/raw/314113f8a7dadb388215396ba5fbee2c610a04d6/chat_template.jinja"
+  },
+  {
+    "model": "tencent/hy3",
+    "label": "Hy3",
+    "file": "tencent.jinja",
+    "url": "https://huggingface.co/tencent/Hy3/raw/a960ebc3da325ba167f069f76c41eb62c9280d22/chat_template.jinja"
+  },
+  {
+    "model": "z-ai/glm-4.7-flash",
+    "label": "GLM 4.7 Flash",
+    "file": "z-ai.jinja",
+    "url": "https://huggingface.co/zai-org/GLM-4.7-Flash/raw/7dd20894a642a0aa287e9827cb1a1f7f91386b67/chat_template.jinja"
+  },
+  {
+    "model": "minimax/minimax-m2.5",
+    "label": "MiniMax M2.5",
+    "file": "minimax.jinja",
+    "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.5/raw/36f171c15db66576b4b40a4011eb77fe9ac770c2/chat_template.jinja"
+  },
+  {
+    "model": "poolside/laguna-s-2.1",
+    "label": "Laguna S 2.1",
+    "file": "poolside.jinja",
+    "url": "https://huggingface.co/poolside/Laguna-S-2.1/raw/0f573140834b11cfac0c2af97a101a7a69a13e22/chat_template.jinja"
+  },
+  {
+    "model": "xiaomi/mimo-v2.5",
+    "label": "MiMo v2.5",
+    "file": "xiaomi-config.json",
+    "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.5/raw/d6bf9db68673d1f903a53d8da417b293fdc97d1f/tokenizer_config.json"
+  },
+  {
+    "model": "qwen/qwen3.8-27b",
+    "label": "Qwen 3.8 27B",
+    "file": "qwen.jinja",
+    "url": "https://huggingface.co/Qwen/Qwen3.8-27B/raw/37561816e66b5b9153b1b64c10968c18c1e6f4a0/chat_template.jinja"
+  },
+  {
+    "model": "moonshotai/kimi-k2.6",
+    "label": "Kimi K2.6",
+    "file": "moonshotai.jinja",
+    "url": "https://huggingface.co/moonshotai/Kimi-K2.6/raw/7eb5002f6aadc958aed6a9177b7ed26bb94011bb/chat_template.jinja"
+  }
+]

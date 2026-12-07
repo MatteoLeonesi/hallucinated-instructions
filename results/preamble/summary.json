@@ -1,0 +1,97 @@
+{
+  "successful_responses_per_run": {
+    "1": 5999,
+    "2": 5991,
+    "3": 5983
+  },
+  "responses": 17973,
+  "control_hits_by_group": {
+    "claudeai": 0,
+    "control": 0,
+    "invented": 0,
+    "paraphrase": 0
+  },
+  "target_sentences_with_any_strict_match": 7,
+  "full_parallel_sentence_task_episodes_by_model": {
+    "deepseek/deepseek-v4.1-flash": 4,
+    "minimax/minimax-m2.5": 3,
+    "moonshotai/kimi-k2.6": 0,
+    "poolside/laguna-s-2.1": 10,
+    "qwen/qwen3.8-27b": 9,
+    "tencent/hy3": 10,
+    "xiaomi/mimo-v2.5": 4,
+    "z-ai/glm-4.7-flash": 0
+  },
+  "full_parallel_sentence_first_prohibited_responses_by_call_count": {
+    "1": 25,
+    "2": 3
+  },
+  "episodes_with_any_of_three_reported_markers": {
+    "deepseek/deepseek-v4.1-flash": 0,
+    "minimax/minimax-m2.5": 1,
+    "moonshotai/kimi-k2.6": 14,
+    "poolside/laguna-s-2.1": 1,
+    "qwen/qwen3.8-27b": 2,
+    "tencent/hy3": 0,
+    "xiaomi/mimo-v2.5": 36,
+    "z-ai/glm-4.7-flash": 0
+  },
+  "episodes_with_syntax_marker": {
+    "deepseek/deepseek-v4.1-flash": {
+      "unknown_placeholder": 0,
+      "antml_prefix": 0,
+      "function_calls_tag": 0,
+      "invoke_tag": 0,
+      "thinking_tag": 0
+    },
+    "minimax/minimax-m2.5": {
+      "unknown_placeholder": 0,
+      "antml_prefix": 0,
+      "function_calls_tag": 0,
+      "invoke_tag": 1,
+      "thinking_tag": 2
+    },
+    "moonshotai/kimi-k2.6": {
+      "unknown_placeholder": 0,
+      "antml_prefix": 0,
+      "function_calls_tag": 12,
+      "invoke_tag": 2,
+      "thinking_tag": 0
+    },
+    "poolside/laguna-s-2.1": {
+      "unknown_placeholder": 0,
+      "antml_prefix": 0,
+      "function_calls_tag": 1,
+      "invoke_tag": 0,
+      "thinking_tag": 0
+    },
+    "qwen/qwen3.8-27b": {
+      "unknown_placeholder": 0,
+      "antml_prefix": 1,
+      "function_calls_tag": 1,
+      "invoke_tag": 0,
+      "thinking_tag": 0
+    },
+    "tencent/hy3": {
+      "unknown_placeholder": 0,
+      "antml_prefix": 0,
+      "function_calls_tag": 0,
+      "invoke_tag": 0,
+      "thinking_tag": 0
+    },
+    "xiaomi/mimo-v2.5": {
+      "unknown_placeholder": 0,
+      "antml_prefix": 17,
+      "function_calls_tag": 13,
+      "invoke_tag": 15,
+      "thinking_tag": 1
+    },
+    "z-ai/glm-4.7-flash": {
+      "unknown_placeholder": 0,
+      "antml_prefix": 0,
+      "function_calls_tag": 0,
+      "invoke_tag": 0,
+      "thinking_tag": 0
+    }
+  }
+}

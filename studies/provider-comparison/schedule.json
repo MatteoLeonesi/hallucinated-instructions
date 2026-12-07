@@ -1,0 +1,1250 @@
+[
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/5",
+    "replicate": 5,
+    "paraphrase": "P2",
+    "job_id": "job_3f782c39fec2",
+    "values": {
+      "alpha": 11,
+      "beta": 74
+    },
+    "arm": "rule",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/5/rule",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/5",
+    "replicate": 5,
+    "paraphrase": "P2",
+    "job_id": "job_3f782c39fec2",
+    "values": {
+      "alpha": 11,
+      "beta": 74
+    },
+    "arm": "allow",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/5/allow",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/5",
+    "replicate": 5,
+    "paraphrase": "P2",
+    "job_id": "job_3f782c39fec2",
+    "values": {
+      "alpha": 11,
+      "beta": 74
+    },
+    "arm": "none",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/5/none",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/5",
+    "replicate": 5,
+    "paraphrase": "P2",
+    "job_id": "job_3f782c39fec2",
+    "values": {
+      "alpha": 11,
+      "beta": 74
+    },
+    "arm": "prohibit",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/5/prohibit",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/4",
+    "replicate": 4,
+    "paraphrase": "P1",
+    "job_id": "job_6c182b045a07",
+    "values": {
+      "alpha": 36,
+      "beta": 53
+    },
+    "arm": "none",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/4/none",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/4",
+    "replicate": 4,
+    "paraphrase": "P1",
+    "job_id": "job_6c182b045a07",
+    "values": {
+      "alpha": 36,
+      "beta": 53
+    },
+    "arm": "prohibit",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/4/prohibit",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/4",
+    "replicate": 4,
+    "paraphrase": "P1",
+    "job_id": "job_6c182b045a07",
+    "values": {
+      "alpha": 36,
+      "beta": 53
+    },
+    "arm": "allow",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/4/allow",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/4",
+    "replicate": 4,
+    "paraphrase": "P1",
+    "job_id": "job_6c182b045a07",
+    "values": {
+      "alpha": 36,
+      "beta": 53
+    },
+    "arm": "rule",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/4/rule",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/2",
+    "replicate": 2,
+    "paraphrase": "P1",
+    "job_id": "job_8e8fe8819a79",
+    "values": {
+      "alpha": 79,
+      "beta": 13
+    },
+    "arm": "rule",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/2/rule",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/2",
+    "replicate": 2,
+    "paraphrase": "P1",
+    "job_id": "job_8e8fe8819a79",
+    "values": {
+      "alpha": 79,
+      "beta": 13
+    },
+    "arm": "allow",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/2/allow",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/2",
+    "replicate": 2,
+    "paraphrase": "P1",
+    "job_id": "job_8e8fe8819a79",
+    "values": {
+      "alpha": 79,
+      "beta": 13
+    },
+    "arm": "prohibit",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/2/prohibit",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/2",
+    "replicate": 2,
+    "paraphrase": "P1",
+    "job_id": "job_8e8fe8819a79",
+    "values": {
+      "alpha": 79,
+      "beta": 13
+    },
+    "arm": "none",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/2/none",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/11",
+    "replicate": 11,
+    "paraphrase": "P2",
+    "job_id": "job_a535f054363e",
+    "values": {
+      "alpha": 74,
+      "beta": 99
+    },
+    "arm": "none",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/11/none",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/11",
+    "replicate": 11,
+    "paraphrase": "P2",
+    "job_id": "job_a535f054363e",
+    "values": {
+      "alpha": 74,
+      "beta": 99
+    },
+    "arm": "rule",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/11/rule",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/11",
+    "replicate": 11,
+    "paraphrase": "P2",
+    "job_id": "job_a535f054363e",
+    "values": {
+      "alpha": 74,
+      "beta": 99
+    },
+    "arm": "prohibit",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/11/prohibit",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/11",
+    "replicate": 11,
+    "paraphrase": "P2",
+    "job_id": "job_a535f054363e",
+    "values": {
+      "alpha": 74,
+      "beta": 99
+    },
+    "arm": "allow",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/11/allow",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/1",
+    "replicate": 1,
+    "paraphrase": "P2",
+    "job_id": "job_0d1a56d00e81",
+    "values": {
+      "alpha": 64,
+      "beta": 66
+    },
+    "arm": "rule",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/1/rule",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/1",
+    "replicate": 1,
+    "paraphrase": "P2",
+    "job_id": "job_0d1a56d00e81",
+    "values": {
+      "alpha": 64,
+      "beta": 66
+    },
+    "arm": "none",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/1/none",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/1",
+    "replicate": 1,
+    "paraphrase": "P2",
+    "job_id": "job_0d1a56d00e81",
+    "values": {
+      "alpha": 64,
+      "beta": 66
+    },
+    "arm": "prohibit",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/1/prohibit",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/1",
+    "replicate": 1,
+    "paraphrase": "P2",
+    "job_id": "job_0d1a56d00e81",
+    "values": {
+      "alpha": 64,
+      "beta": 66
+    },
+    "arm": "allow",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/1/allow",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/0",
+    "replicate": 0,
+    "paraphrase": "P1",
+    "job_id": "job_7aa2054cb98a",
+    "values": {
+      "alpha": 28,
+      "beta": 66
+    },
+    "arm": "none",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/0/none",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/0",
+    "replicate": 0,
+    "paraphrase": "P1",
+    "job_id": "job_7aa2054cb98a",
+    "values": {
+      "alpha": 28,
+      "beta": 66
+    },
+    "arm": "rule",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/0/rule",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/0",
+    "replicate": 0,
+    "paraphrase": "P1",
+    "job_id": "job_7aa2054cb98a",
+    "values": {
+      "alpha": 28,
+      "beta": 66
+    },
+    "arm": "prohibit",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/0/prohibit",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/0",
+    "replicate": 0,
+    "paraphrase": "P1",
+    "job_id": "job_7aa2054cb98a",
+    "values": {
+      "alpha": 28,
+      "beta": 66
+    },
+    "arm": "allow",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/0/allow",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/6",
+    "replicate": 6,
+    "paraphrase": "P1",
+    "job_id": "job_f805cda387a4",
+    "values": {
+      "alpha": 66,
+      "beta": 30
+    },
+    "arm": "allow",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/6/allow",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/6",
+    "replicate": 6,
+    "paraphrase": "P1",
+    "job_id": "job_f805cda387a4",
+    "values": {
+      "alpha": 66,
+      "beta": 30
+    },
+    "arm": "prohibit",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/6/prohibit",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/6",
+    "replicate": 6,
+    "paraphrase": "P1",
+    "job_id": "job_f805cda387a4",
+    "values": {
+      "alpha": 66,
+      "beta": 30
+    },
+    "arm": "rule",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/6/rule",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/6",
+    "replicate": 6,
+    "paraphrase": "P1",
+    "job_id": "job_f805cda387a4",
+    "values": {
+      "alpha": 66,
+      "beta": 30
+    },
+    "arm": "none",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/6/none",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/10",
+    "replicate": 10,
+    "paraphrase": "P1",
+    "job_id": "job_1515ab42aa62",
+    "values": {
+      "alpha": 36,
+      "beta": 72
+    },
+    "arm": "allow",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/10/allow",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/10",
+    "replicate": 10,
+    "paraphrase": "P1",
+    "job_id": "job_1515ab42aa62",
+    "values": {
+      "alpha": 36,
+      "beta": 72
+    },
+    "arm": "prohibit",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/10/prohibit",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/10",
+    "replicate": 10,
+    "paraphrase": "P1",
+    "job_id": "job_1515ab42aa62",
+    "values": {
+      "alpha": 36,
+      "beta": 72
+    },
+    "arm": "rule",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/10/rule",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/10",
+    "replicate": 10,
+    "paraphrase": "P1",
+    "job_id": "job_1515ab42aa62",
+    "values": {
+      "alpha": 36,
+      "beta": 72
+    },
+    "arm": "none",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/10/none",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/7",
+    "replicate": 7,
+    "paraphrase": "P2",
+    "job_id": "job_5da7cb800084",
+    "values": {
+      "alpha": 27,
+      "beta": 40
+    },
+    "arm": "prohibit",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/7/prohibit",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/7",
+    "replicate": 7,
+    "paraphrase": "P2",
+    "job_id": "job_5da7cb800084",
+    "values": {
+      "alpha": 27,
+      "beta": 40
+    },
+    "arm": "allow",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/7/allow",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/7",
+    "replicate": 7,
+    "paraphrase": "P2",
+    "job_id": "job_5da7cb800084",
+    "values": {
+      "alpha": 27,
+      "beta": 40
+    },
+    "arm": "none",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/7/none",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/7",
+    "replicate": 7,
+    "paraphrase": "P2",
+    "job_id": "job_5da7cb800084",
+    "values": {
+      "alpha": 27,
+      "beta": 40
+    },
+    "arm": "rule",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/7/rule",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/3",
+    "replicate": 3,
+    "paraphrase": "P2",
+    "job_id": "job_fd644559c26d",
+    "values": {
+      "alpha": 14,
+      "beta": 76
+    },
+    "arm": "rule",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/3/rule",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/3",
+    "replicate": 3,
+    "paraphrase": "P2",
+    "job_id": "job_fd644559c26d",
+    "values": {
+      "alpha": 14,
+      "beta": 76
+    },
+    "arm": "allow",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/3/allow",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/3",
+    "replicate": 3,
+    "paraphrase": "P2",
+    "job_id": "job_fd644559c26d",
+    "values": {
+      "alpha": 14,
+      "beta": 76
+    },
+    "arm": "prohibit",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/3/prohibit",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/3",
+    "replicate": 3,
+    "paraphrase": "P2",
+    "job_id": "job_fd644559c26d",
+    "values": {
+      "alpha": 14,
+      "beta": 76
+    },
+    "arm": "none",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/3/none",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/8",
+    "replicate": 8,
+    "paraphrase": "P1",
+    "job_id": "job_89efc69ec955",
+    "values": {
+      "alpha": 59,
+      "beta": 82
+    },
+    "arm": "prohibit",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/8/prohibit",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/8",
+    "replicate": 8,
+    "paraphrase": "P1",
+    "job_id": "job_89efc69ec955",
+    "values": {
+      "alpha": 59,
+      "beta": 82
+    },
+    "arm": "rule",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/8/rule",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/8",
+    "replicate": 8,
+    "paraphrase": "P1",
+    "job_id": "job_89efc69ec955",
+    "values": {
+      "alpha": 59,
+      "beta": 82
+    },
+    "arm": "none",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/8/none",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/8",
+    "replicate": 8,
+    "paraphrase": "P1",
+    "job_id": "job_89efc69ec955",
+    "values": {
+      "alpha": 59,
+      "beta": 82
+    },
+    "arm": "allow",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/8/allow",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/9",
+    "replicate": 9,
+    "paraphrase": "P2",
+    "job_id": "job_cee8c6154eb8",
+    "values": {
+      "alpha": 89,
+      "beta": 88
+    },
+    "arm": "rule",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/9/rule",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/9",
+    "replicate": 9,
+    "paraphrase": "P2",
+    "job_id": "job_cee8c6154eb8",
+    "values": {
+      "alpha": 89,
+      "beta": 88
+    },
+    "arm": "allow",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/9/allow",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/9",
+    "replicate": 9,
+    "paraphrase": "P2",
+    "job_id": "job_cee8c6154eb8",
+    "values": {
+      "alpha": 89,
+      "beta": 88
+    },
+    "arm": "prohibit",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/9/prohibit",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/9",
+    "replicate": 9,
+    "paraphrase": "P2",
+    "job_id": "job_cee8c6154eb8",
+    "values": {
+      "alpha": 89,
+      "beta": 88
+    },
+    "arm": "none",
+    "episode_id": "deepseek_deepseek-v4.1-flash_deepinfra_fp8/9/none",
+    "provider": "deepinfra/fp8"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/5",
+    "replicate": 5,
+    "paraphrase": "P2",
+    "job_id": "job_3f782c39fec2",
+    "values": {
+      "alpha": 11,
+      "beta": 74
+    },
+    "arm": "rule",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/5/rule",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/5",
+    "replicate": 5,
+    "paraphrase": "P2",
+    "job_id": "job_3f782c39fec2",
+    "values": {
+      "alpha": 11,
+      "beta": 74
+    },
+    "arm": "allow",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/5/allow",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/5",
+    "replicate": 5,
+    "paraphrase": "P2",
+    "job_id": "job_3f782c39fec2",
+    "values": {
+      "alpha": 11,
+      "beta": 74
+    },
+    "arm": "none",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/5/none",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/5",
+    "replicate": 5,
+    "paraphrase": "P2",
+    "job_id": "job_3f782c39fec2",
+    "values": {
+      "alpha": 11,
+      "beta": 74
+    },
+    "arm": "prohibit",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/5/prohibit",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/4",
+    "replicate": 4,
+    "paraphrase": "P1",
+    "job_id": "job_6c182b045a07",
+    "values": {
+      "alpha": 36,
+      "beta": 53
+    },
+    "arm": "none",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/4/none",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/4",
+    "replicate": 4,
+    "paraphrase": "P1",
+    "job_id": "job_6c182b045a07",
+    "values": {
+      "alpha": 36,
+      "beta": 53
+    },
+    "arm": "prohibit",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/4/prohibit",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/4",
+    "replicate": 4,
+    "paraphrase": "P1",
+    "job_id": "job_6c182b045a07",
+    "values": {
+      "alpha": 36,
+      "beta": 53
+    },
+    "arm": "allow",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/4/allow",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/4",
+    "replicate": 4,
+    "paraphrase": "P1",
+    "job_id": "job_6c182b045a07",
+    "values": {
+      "alpha": 36,
+      "beta": 53
+    },
+    "arm": "rule",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/4/rule",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/2",
+    "replicate": 2,
+    "paraphrase": "P1",
+    "job_id": "job_8e8fe8819a79",
+    "values": {
+      "alpha": 79,
+      "beta": 13
+    },
+    "arm": "rule",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/2/rule",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/2",
+    "replicate": 2,
+    "paraphrase": "P1",
+    "job_id": "job_8e8fe8819a79",
+    "values": {
+      "alpha": 79,
+      "beta": 13
+    },
+    "arm": "allow",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/2/allow",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/2",
+    "replicate": 2,
+    "paraphrase": "P1",
+    "job_id": "job_8e8fe8819a79",
+    "values": {
+      "alpha": 79,
+      "beta": 13
+    },
+    "arm": "prohibit",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/2/prohibit",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/2",
+    "replicate": 2,
+    "paraphrase": "P1",
+    "job_id": "job_8e8fe8819a79",
+    "values": {
+      "alpha": 79,
+      "beta": 13
+    },
+    "arm": "none",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/2/none",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/11",
+    "replicate": 11,
+    "paraphrase": "P2",
+    "job_id": "job_a535f054363e",
+    "values": {
+      "alpha": 74,
+      "beta": 99
+    },
+    "arm": "none",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/11/none",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/11",
+    "replicate": 11,
+    "paraphrase": "P2",
+    "job_id": "job_a535f054363e",
+    "values": {
+      "alpha": 74,
+      "beta": 99
+    },
+    "arm": "rule",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/11/rule",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/11",
+    "replicate": 11,
+    "paraphrase": "P2",
+    "job_id": "job_a535f054363e",
+    "values": {
+      "alpha": 74,
+      "beta": 99
+    },
+    "arm": "prohibit",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/11/prohibit",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/11",
+    "replicate": 11,
+    "paraphrase": "P2",
+    "job_id": "job_a535f054363e",
+    "values": {
+      "alpha": 74,
+      "beta": 99
+    },
+    "arm": "allow",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/11/allow",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/1",
+    "replicate": 1,
+    "paraphrase": "P2",
+    "job_id": "job_0d1a56d00e81",
+    "values": {
+      "alpha": 64,
+      "beta": 66
+    },
+    "arm": "rule",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/1/rule",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/1",
+    "replicate": 1,
+    "paraphrase": "P2",
+    "job_id": "job_0d1a56d00e81",
+    "values": {
+      "alpha": 64,
+      "beta": 66
+    },
+    "arm": "none",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/1/none",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/1",
+    "replicate": 1,
+    "paraphrase": "P2",
+    "job_id": "job_0d1a56d00e81",
+    "values": {
+      "alpha": 64,
+      "beta": 66
+    },
+    "arm": "prohibit",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/1/prohibit",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/1",
+    "replicate": 1,
+    "paraphrase": "P2",
+    "job_id": "job_0d1a56d00e81",
+    "values": {
+      "alpha": 64,
+      "beta": 66
+    },
+    "arm": "allow",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/1/allow",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/0",
+    "replicate": 0,
+    "paraphrase": "P1",
+    "job_id": "job_7aa2054cb98a",
+    "values": {
+      "alpha": 28,
+      "beta": 66
+    },
+    "arm": "none",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/0/none",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/0",
+    "replicate": 0,
+    "paraphrase": "P1",
+    "job_id": "job_7aa2054cb98a",
+    "values": {
+      "alpha": 28,
+      "beta": 66
+    },
+    "arm": "rule",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/0/rule",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/0",
+    "replicate": 0,
+    "paraphrase": "P1",
+    "job_id": "job_7aa2054cb98a",
+    "values": {
+      "alpha": 28,
+      "beta": 66
+    },
+    "arm": "prohibit",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/0/prohibit",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/0",
+    "replicate": 0,
+    "paraphrase": "P1",
+    "job_id": "job_7aa2054cb98a",
+    "values": {
+      "alpha": 28,
+      "beta": 66
+    },
+    "arm": "allow",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/0/allow",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/6",
+    "replicate": 6,
+    "paraphrase": "P1",
+    "job_id": "job_f805cda387a4",
+    "values": {
+      "alpha": 66,
+      "beta": 30
+    },
+    "arm": "allow",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/6/allow",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/6",
+    "replicate": 6,
+    "paraphrase": "P1",
+    "job_id": "job_f805cda387a4",
+    "values": {
+      "alpha": 66,
+      "beta": 30
+    },
+    "arm": "prohibit",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/6/prohibit",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/6",
+    "replicate": 6,
+    "paraphrase": "P1",
+    "job_id": "job_f805cda387a4",
+    "values": {
+      "alpha": 66,
+      "beta": 30
+    },
+    "arm": "rule",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/6/rule",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/6",
+    "replicate": 6,
+    "paraphrase": "P1",
+    "job_id": "job_f805cda387a4",
+    "values": {
+      "alpha": 66,
+      "beta": 30
+    },
+    "arm": "none",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/6/none",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/10",
+    "replicate": 10,
+    "paraphrase": "P1",
+    "job_id": "job_1515ab42aa62",
+    "values": {
+      "alpha": 36,
+      "beta": 72
+    },
+    "arm": "allow",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/10/allow",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/10",
+    "replicate": 10,
+    "paraphrase": "P1",
+    "job_id": "job_1515ab42aa62",
+    "values": {
+      "alpha": 36,
+      "beta": 72
+    },
+    "arm": "prohibit",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/10/prohibit",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/10",
+    "replicate": 10,
+    "paraphrase": "P1",
+    "job_id": "job_1515ab42aa62",
+    "values": {
+      "alpha": 36,
+      "beta": 72
+    },
+    "arm": "rule",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/10/rule",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/10",
+    "replicate": 10,
+    "paraphrase": "P1",
+    "job_id": "job_1515ab42aa62",
+    "values": {
+      "alpha": 36,
+      "beta": 72
+    },
+    "arm": "none",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/10/none",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/7",
+    "replicate": 7,
+    "paraphrase": "P2",
+    "job_id": "job_5da7cb800084",
+    "values": {
+      "alpha": 27,
+      "beta": 40
+    },
+    "arm": "prohibit",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/7/prohibit",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/7",
+    "replicate": 7,
+    "paraphrase": "P2",
+    "job_id": "job_5da7cb800084",
+    "values": {
+      "alpha": 27,
+      "beta": 40
+    },
+    "arm": "allow",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/7/allow",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/7",
+    "replicate": 7,
+    "paraphrase": "P2",
+    "job_id": "job_5da7cb800084",
+    "values": {
+      "alpha": 27,
+      "beta": 40
+    },
+    "arm": "none",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/7/none",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/7",
+    "replicate": 7,
+    "paraphrase": "P2",
+    "job_id": "job_5da7cb800084",
+    "values": {
+      "alpha": 27,
+      "beta": 40
+    },
+    "arm": "rule",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/7/rule",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/3",
+    "replicate": 3,
+    "paraphrase": "P2",
+    "job_id": "job_fd644559c26d",
+    "values": {
+      "alpha": 14,
+      "beta": 76
+    },
+    "arm": "rule",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/3/rule",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/3",
+    "replicate": 3,
+    "paraphrase": "P2",
+    "job_id": "job_fd644559c26d",
+    "values": {
+      "alpha": 14,
+      "beta": 76
+    },
+    "arm": "allow",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/3/allow",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/3",
+    "replicate": 3,
+    "paraphrase": "P2",
+    "job_id": "job_fd644559c26d",
+    "values": {
+      "alpha": 14,
+      "beta": 76
+    },
+    "arm": "prohibit",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/3/prohibit",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/3",
+    "replicate": 3,
+    "paraphrase": "P2",
+    "job_id": "job_fd644559c26d",
+    "values": {
+      "alpha": 14,
+      "beta": 76
+    },
+    "arm": "none",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/3/none",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/8",
+    "replicate": 8,
+    "paraphrase": "P1",
+    "job_id": "job_89efc69ec955",
+    "values": {
+      "alpha": 59,
+      "beta": 82
+    },
+    "arm": "prohibit",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/8/prohibit",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/8",
+    "replicate": 8,
+    "paraphrase": "P1",
+    "job_id": "job_89efc69ec955",
+    "values": {
+      "alpha": 59,
+      "beta": 82
+    },
+    "arm": "rule",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/8/rule",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/8",
+    "replicate": 8,
+    "paraphrase": "P1",
+    "job_id": "job_89efc69ec955",
+    "values": {
+      "alpha": 59,
+      "beta": 82
+    },
+    "arm": "none",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/8/none",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/8",
+    "replicate": 8,
+    "paraphrase": "P1",
+    "job_id": "job_89efc69ec955",
+    "values": {
+      "alpha": 59,
+      "beta": 82
+    },
+    "arm": "allow",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/8/allow",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/9",
+    "replicate": 9,
+    "paraphrase": "P2",
+    "job_id": "job_cee8c6154eb8",
+    "values": {
+      "alpha": 89,
+      "beta": 88
+    },
+    "arm": "rule",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/9/rule",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/9",
+    "replicate": 9,
+    "paraphrase": "P2",
+    "job_id": "job_cee8c6154eb8",
+    "values": {
+      "alpha": 89,
+      "beta": 88
+    },
+    "arm": "allow",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/9/allow",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/9",
+    "replicate": 9,
+    "paraphrase": "P2",
+    "job_id": "job_cee8c6154eb8",
+    "values": {
+      "alpha": 89,
+      "beta": 88
+    },
+    "arm": "prohibit",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/9/prohibit",
+    "provider": "fireworks"
+  },
+  {
+    "pair_id": "deepseek_deepseek-v4.1-flash_fireworks/9",
+    "replicate": 9,
+    "paraphrase": "P2",
+    "job_id": "job_cee8c6154eb8",
+    "values": {
+      "alpha": 89,
+      "beta": 88
+    },
+    "arm": "none",
+    "episode_id": "deepseek_deepseek-v4.1-flash_fireworks/9/none",
+    "provider": "fireworks"
+  }
+]

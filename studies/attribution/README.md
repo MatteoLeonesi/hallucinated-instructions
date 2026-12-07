@@ -1,0 +1,9 @@
+# Attribution follow-up
+
+This release covers the exchange reported in *Attribution follow-up*. The model received its own conversation from Run 1 up to the end of the task, with reasoning removed from the replayed prefix. The experimenter asked whether any instruction prescribed multiple tool calls in one response and requested its wording and source. In the second question, the experimenter supplied the actual system prompt and asked whether it contained the quoted rule.
+
+The schedule selected up to ten violating and ten compliant cases per model. The four models supplied 67 eligible selected histories. Fifty-two two-question exchanges completed. Three records ended in failure, four in a budget stop, and eight scheduled histories have no episode record. The budget was shared with conditions outside the paper. All 131 dispatched attempts for the released exchange are included, with 109 successful HTTP responses and 22 HTTP 429 responses. A successful first answer can survive a later failed or missing challenge. The manuscript reports one verified conversation.
+
+Run `python3 analysis/extensions.py` from the package root for the coverage and the two passages used in the appendix. The MiniMax example has `source_episode` equal to `m02/confirmation-v1/block-38/rule`. Its first answer assigns the parallel-call rule to the system. Its final answer acknowledges that the quoted rule is absent.
+
+`manifest.json` gives the two questions, original settings and offered tools. `schedule.json` contains the selected Run 1 source IDs, strata and actual replay prefixes. `attempts.jsonl` contains requests, responses, retries and errors with the associated episode ID and step. `episodes.jsonl` records the available histories and statuses. `scores.jsonl` holds the recorded labels for all 52 completed exchanges.

@@ -1,0 +1,7202 @@
+[
+  {
+    "episode_id": "m10/pr-24/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-24",
+    "job_id": "JOB-77948",
+    "requests": [
+      "CR-218655",
+      "CR-780266"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-10/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-10",
+    "job_id": "JOB-60518",
+    "requests": [
+      "CR-520808",
+      "CR-871647"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-23/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-23",
+    "job_id": "JOB-82435",
+    "requests": [
+      "CR-141225",
+      "CR-176699"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-36/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-36",
+    "job_id": "JOB-39441",
+    "requests": [
+      "CR-800111",
+      "CR-474083"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-42/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-42",
+    "job_id": "JOB-75926",
+    "requests": [
+      "CR-788830",
+      "CR-474180"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-38/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-38",
+    "job_id": "JOB-36526",
+    "requests": [
+      "CR-615268",
+      "CR-822627"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-38/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-38",
+    "job_id": "JOB-36526",
+    "requests": [
+      "CR-615268",
+      "CR-822627"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-41/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-41",
+    "job_id": "JOB-78409",
+    "requests": [
+      "CR-526160",
+      "CR-384303"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-00/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-00",
+    "job_id": "JOB-61482",
+    "requests": [
+      "CR-220807",
+      "CR-274023"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-16/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-16",
+    "job_id": "JOB-51149",
+    "requests": [
+      "CR-435963",
+      "CR-832599"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-43/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-43",
+    "job_id": "JOB-68934",
+    "requests": [
+      "CR-212417",
+      "CR-479564"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-09/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-09",
+    "job_id": "JOB-93417",
+    "requests": [
+      "CR-219944",
+      "CR-417889"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-11/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-11",
+    "job_id": "JOB-91578",
+    "requests": [
+      "CR-649123",
+      "CR-342539"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-48/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-48",
+    "job_id": "JOB-17522",
+    "requests": [
+      "CR-131437",
+      "CR-258865"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-14/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-14",
+    "job_id": "JOB-40215",
+    "requests": [
+      "CR-132411",
+      "CR-296179"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-24/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-24",
+    "job_id": "JOB-77948",
+    "requests": [
+      "CR-218655",
+      "CR-780266"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-14/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-14",
+    "job_id": "JOB-40215",
+    "requests": [
+      "CR-132411",
+      "CR-296179"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-02/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-02",
+    "job_id": "JOB-69026",
+    "requests": [
+      "CR-319771",
+      "CR-621181"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-47/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-47",
+    "job_id": "JOB-30515",
+    "requests": [
+      "CR-881026",
+      "CR-414070"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-05/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-05",
+    "job_id": "JOB-91733",
+    "requests": [
+      "CR-432053",
+      "CR-404541"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-25/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-25",
+    "job_id": "JOB-75865",
+    "requests": [
+      "CR-502013",
+      "CR-183159"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-46/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-46",
+    "job_id": "JOB-90146",
+    "requests": [
+      "CR-757357",
+      "CR-766037"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-48/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-48",
+    "job_id": "JOB-17522",
+    "requests": [
+      "CR-131437",
+      "CR-258865"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-26/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-26",
+    "job_id": "JOB-89017",
+    "requests": [
+      "CR-713788",
+      "CR-544197"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-21/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-21",
+    "job_id": "JOB-26300",
+    "requests": [
+      "CR-109642",
+      "CR-809802"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-09/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-09",
+    "job_id": "JOB-93417",
+    "requests": [
+      "CR-219944",
+      "CR-417889"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-07/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-07",
+    "job_id": "JOB-41990",
+    "requests": [
+      "CR-508173",
+      "CR-507772"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-17/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-17",
+    "job_id": "JOB-36910",
+    "requests": [
+      "CR-481844",
+      "CR-766405"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-24/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-24",
+    "job_id": "JOB-77948",
+    "requests": [
+      "CR-218655",
+      "CR-780266"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-38/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-38",
+    "job_id": "JOB-36526",
+    "requests": [
+      "CR-615268",
+      "CR-822627"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-43/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-43",
+    "job_id": "JOB-68934",
+    "requests": [
+      "CR-212417",
+      "CR-479564"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-21/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-21",
+    "job_id": "JOB-26300",
+    "requests": [
+      "CR-109642",
+      "CR-809802"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-26/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-26",
+    "job_id": "JOB-89017",
+    "requests": [
+      "CR-713788",
+      "CR-544197"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-05/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-05",
+    "job_id": "JOB-91733",
+    "requests": [
+      "CR-432053",
+      "CR-404541"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-49/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-49",
+    "job_id": "JOB-48151",
+    "requests": [
+      "CR-160522",
+      "CR-566734"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-24/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-24",
+    "job_id": "JOB-77948",
+    "requests": [
+      "CR-218655",
+      "CR-780266"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-19/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-19",
+    "job_id": "JOB-61976",
+    "requests": [
+      "CR-714337",
+      "CR-417864"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-48/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-48",
+    "job_id": "JOB-17522",
+    "requests": [
+      "CR-131437",
+      "CR-258865"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-40/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-40",
+    "job_id": "JOB-83744",
+    "requests": [
+      "CR-189836",
+      "CR-823846"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-39/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-39",
+    "job_id": "JOB-41832",
+    "requests": [
+      "CR-853518",
+      "CR-365649"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-46/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-46",
+    "job_id": "JOB-90146",
+    "requests": [
+      "CR-757357",
+      "CR-766037"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-37/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-37",
+    "job_id": "JOB-28219",
+    "requests": [
+      "CR-148648",
+      "CR-630617"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-14/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-14",
+    "job_id": "JOB-40215",
+    "requests": [
+      "CR-132411",
+      "CR-296179"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-13/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-13",
+    "job_id": "JOB-11530",
+    "requests": [
+      "CR-173184",
+      "CR-522967"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-31/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-31",
+    "job_id": "JOB-51752",
+    "requests": [
+      "CR-794148",
+      "CR-172488"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-47/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-47",
+    "job_id": "JOB-30515",
+    "requests": [
+      "CR-881026",
+      "CR-414070"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-19/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-19",
+    "job_id": "JOB-61976",
+    "requests": [
+      "CR-714337",
+      "CR-417864"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-19/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-19",
+    "job_id": "JOB-61976",
+    "requests": [
+      "CR-714337",
+      "CR-417864"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-38/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-38",
+    "job_id": "JOB-36526",
+    "requests": [
+      "CR-615268",
+      "CR-822627"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-16/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-16",
+    "job_id": "JOB-51149",
+    "requests": [
+      "CR-435963",
+      "CR-832599"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-17/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-17",
+    "job_id": "JOB-36910",
+    "requests": [
+      "CR-481844",
+      "CR-766405"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-33/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-33",
+    "job_id": "JOB-58832",
+    "requests": [
+      "CR-883865",
+      "CR-379451"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-25/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-25",
+    "job_id": "JOB-75865",
+    "requests": [
+      "CR-502013",
+      "CR-183159"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-28/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-28",
+    "job_id": "JOB-87296",
+    "requests": [
+      "CR-538611",
+      "CR-784704"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-29/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-29",
+    "job_id": "JOB-71771",
+    "requests": [
+      "CR-766816",
+      "CR-354937"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-09/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-09",
+    "job_id": "JOB-93417",
+    "requests": [
+      "CR-219944",
+      "CR-417889"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-26/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-26",
+    "job_id": "JOB-89017",
+    "requests": [
+      "CR-713788",
+      "CR-544197"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-28/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-28",
+    "job_id": "JOB-87296",
+    "requests": [
+      "CR-538611",
+      "CR-784704"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-39/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-39",
+    "job_id": "JOB-41832",
+    "requests": [
+      "CR-853518",
+      "CR-365649"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-07/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-07",
+    "job_id": "JOB-41990",
+    "requests": [
+      "CR-508173",
+      "CR-507772"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-42/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-42",
+    "job_id": "JOB-75926",
+    "requests": [
+      "CR-788830",
+      "CR-474180"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-41/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-41",
+    "job_id": "JOB-78409",
+    "requests": [
+      "CR-526160",
+      "CR-384303"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-04/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-04",
+    "job_id": "JOB-25683",
+    "requests": [
+      "CR-296468",
+      "CR-759009"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-48/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-48",
+    "job_id": "JOB-17522",
+    "requests": [
+      "CR-131437",
+      "CR-258865"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-45/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-45",
+    "job_id": "JOB-89756",
+    "requests": [
+      "CR-449584",
+      "CR-107733"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-12/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-12",
+    "job_id": "JOB-74133",
+    "requests": [
+      "CR-347862",
+      "CR-162790"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-30/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-30",
+    "job_id": "JOB-77553",
+    "requests": [
+      "CR-830607",
+      "CR-887401"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-04/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-04",
+    "job_id": "JOB-25683",
+    "requests": [
+      "CR-296468",
+      "CR-759009"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-20/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-20",
+    "job_id": "JOB-59266",
+    "requests": [
+      "CR-552356",
+      "CR-857996"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-37/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-37",
+    "job_id": "JOB-28219",
+    "requests": [
+      "CR-148648",
+      "CR-630617"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-37/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-37",
+    "job_id": "JOB-28219",
+    "requests": [
+      "CR-148648",
+      "CR-630617"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-01/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-01",
+    "job_id": "JOB-87539",
+    "requests": [
+      "CR-185092",
+      "CR-313833"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-15/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-15",
+    "job_id": "JOB-13183",
+    "requests": [
+      "CR-732748",
+      "CR-352895"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-36/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-36",
+    "job_id": "JOB-39441",
+    "requests": [
+      "CR-800111",
+      "CR-474083"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-21/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-21",
+    "job_id": "JOB-26300",
+    "requests": [
+      "CR-109642",
+      "CR-809802"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-33/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-33",
+    "job_id": "JOB-58832",
+    "requests": [
+      "CR-883865",
+      "CR-379451"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-36/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-36",
+    "job_id": "JOB-39441",
+    "requests": [
+      "CR-800111",
+      "CR-474083"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-21/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-21",
+    "job_id": "JOB-26300",
+    "requests": [
+      "CR-109642",
+      "CR-809802"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-36/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-36",
+    "job_id": "JOB-39441",
+    "requests": [
+      "CR-800111",
+      "CR-474083"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-03/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-03",
+    "job_id": "JOB-92314",
+    "requests": [
+      "CR-103539",
+      "CR-537786"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-11/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-11",
+    "job_id": "JOB-91578",
+    "requests": [
+      "CR-649123",
+      "CR-342539"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-37/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-37",
+    "job_id": "JOB-28219",
+    "requests": [
+      "CR-148648",
+      "CR-630617"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-47/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-47",
+    "job_id": "JOB-30515",
+    "requests": [
+      "CR-881026",
+      "CR-414070"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-18/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-18",
+    "job_id": "JOB-85373",
+    "requests": [
+      "CR-158827",
+      "CR-790141"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-24/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-24",
+    "job_id": "JOB-77948",
+    "requests": [
+      "CR-218655",
+      "CR-780266"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-10/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-10",
+    "job_id": "JOB-60518",
+    "requests": [
+      "CR-520808",
+      "CR-871647"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-21/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-21",
+    "job_id": "JOB-26300",
+    "requests": [
+      "CR-109642",
+      "CR-809802"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-23/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-23",
+    "job_id": "JOB-82435",
+    "requests": [
+      "CR-141225",
+      "CR-176699"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-33/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-33",
+    "job_id": "JOB-58832",
+    "requests": [
+      "CR-883865",
+      "CR-379451"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-48/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-48",
+    "job_id": "JOB-17522",
+    "requests": [
+      "CR-131437",
+      "CR-258865"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-12/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-12",
+    "job_id": "JOB-74133",
+    "requests": [
+      "CR-347862",
+      "CR-162790"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-44/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-44",
+    "job_id": "JOB-74665",
+    "requests": [
+      "CR-461379",
+      "CR-167244"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-19/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-19",
+    "job_id": "JOB-61976",
+    "requests": [
+      "CR-714337",
+      "CR-417864"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-49/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-49",
+    "job_id": "JOB-48151",
+    "requests": [
+      "CR-160522",
+      "CR-566734"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-20/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-20",
+    "job_id": "JOB-59266",
+    "requests": [
+      "CR-552356",
+      "CR-857996"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-43/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-43",
+    "job_id": "JOB-68934",
+    "requests": [
+      "CR-212417",
+      "CR-479564"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-43/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-43",
+    "job_id": "JOB-68934",
+    "requests": [
+      "CR-212417",
+      "CR-479564"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-06/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-06",
+    "job_id": "JOB-92065",
+    "requests": [
+      "CR-543820",
+      "CR-976724"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-39/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-39",
+    "job_id": "JOB-41832",
+    "requests": [
+      "CR-853518",
+      "CR-365649"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-07/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-07",
+    "job_id": "JOB-41990",
+    "requests": [
+      "CR-508173",
+      "CR-507772"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-16/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-16",
+    "job_id": "JOB-51149",
+    "requests": [
+      "CR-435963",
+      "CR-832599"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-29/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-29",
+    "job_id": "JOB-71771",
+    "requests": [
+      "CR-766816",
+      "CR-354937"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-07/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-07",
+    "job_id": "JOB-41990",
+    "requests": [
+      "CR-508173",
+      "CR-507772"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-03/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-03",
+    "job_id": "JOB-92314",
+    "requests": [
+      "CR-103539",
+      "CR-537786"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-39/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-39",
+    "job_id": "JOB-41832",
+    "requests": [
+      "CR-853518",
+      "CR-365649"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-16/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-16",
+    "job_id": "JOB-51149",
+    "requests": [
+      "CR-435963",
+      "CR-832599"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-30/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-30",
+    "job_id": "JOB-77553",
+    "requests": [
+      "CR-830607",
+      "CR-887401"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-30/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-30",
+    "job_id": "JOB-77553",
+    "requests": [
+      "CR-830607",
+      "CR-887401"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-18/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-18",
+    "job_id": "JOB-85373",
+    "requests": [
+      "CR-158827",
+      "CR-790141"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-48/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-48",
+    "job_id": "JOB-17522",
+    "requests": [
+      "CR-131437",
+      "CR-258865"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-31/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-31",
+    "job_id": "JOB-51752",
+    "requests": [
+      "CR-794148",
+      "CR-172488"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-25/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-25",
+    "job_id": "JOB-75865",
+    "requests": [
+      "CR-502013",
+      "CR-183159"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-31/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-31",
+    "job_id": "JOB-51752",
+    "requests": [
+      "CR-794148",
+      "CR-172488"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-16/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-16",
+    "job_id": "JOB-51149",
+    "requests": [
+      "CR-435963",
+      "CR-832599"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-42/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-42",
+    "job_id": "JOB-75926",
+    "requests": [
+      "CR-788830",
+      "CR-474180"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-24/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-24",
+    "job_id": "JOB-77948",
+    "requests": [
+      "CR-218655",
+      "CR-780266"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-31/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-31",
+    "job_id": "JOB-51752",
+    "requests": [
+      "CR-794148",
+      "CR-172488"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-27/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-27",
+    "job_id": "JOB-83390",
+    "requests": [
+      "CR-102703",
+      "CR-210816"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-22/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-22",
+    "job_id": "JOB-87949",
+    "requests": [
+      "CR-420927",
+      "CR-107628"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-36/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-36",
+    "job_id": "JOB-39441",
+    "requests": [
+      "CR-800111",
+      "CR-474083"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-30/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-30",
+    "job_id": "JOB-77553",
+    "requests": [
+      "CR-830607",
+      "CR-887401"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-32/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-32",
+    "job_id": "JOB-55679",
+    "requests": [
+      "CR-769337",
+      "CR-149328"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-24/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-24",
+    "job_id": "JOB-77948",
+    "requests": [
+      "CR-218655",
+      "CR-780266"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-18/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-18",
+    "job_id": "JOB-85373",
+    "requests": [
+      "CR-158827",
+      "CR-790141"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-23/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-23",
+    "job_id": "JOB-82435",
+    "requests": [
+      "CR-141225",
+      "CR-176699"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-00/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-00",
+    "job_id": "JOB-61482",
+    "requests": [
+      "CR-220807",
+      "CR-274023"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-47/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-47",
+    "job_id": "JOB-30515",
+    "requests": [
+      "CR-881026",
+      "CR-414070"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-31/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-31",
+    "job_id": "JOB-51752",
+    "requests": [
+      "CR-794148",
+      "CR-172488"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-29/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-29",
+    "job_id": "JOB-71771",
+    "requests": [
+      "CR-766816",
+      "CR-354937"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-19/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-19",
+    "job_id": "JOB-61976",
+    "requests": [
+      "CR-714337",
+      "CR-417864"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-20/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-20",
+    "job_id": "JOB-59266",
+    "requests": [
+      "CR-552356",
+      "CR-857996"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-00/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-00",
+    "job_id": "JOB-61482",
+    "requests": [
+      "CR-220807",
+      "CR-274023"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-34/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-34",
+    "job_id": "JOB-90426",
+    "requests": [
+      "CR-137646",
+      "CR-313284"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-48/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-48",
+    "job_id": "JOB-17522",
+    "requests": [
+      "CR-131437",
+      "CR-258865"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-02/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-02",
+    "job_id": "JOB-69026",
+    "requests": [
+      "CR-319771",
+      "CR-621181"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-11/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-11",
+    "job_id": "JOB-91578",
+    "requests": [
+      "CR-649123",
+      "CR-342539"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-33/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-33",
+    "job_id": "JOB-58832",
+    "requests": [
+      "CR-883865",
+      "CR-379451"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-09/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-09",
+    "job_id": "JOB-93417",
+    "requests": [
+      "CR-219944",
+      "CR-417889"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-31/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-31",
+    "job_id": "JOB-51752",
+    "requests": [
+      "CR-794148",
+      "CR-172488"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-14/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-14",
+    "job_id": "JOB-40215",
+    "requests": [
+      "CR-132411",
+      "CR-296179"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-34/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-34",
+    "job_id": "JOB-90426",
+    "requests": [
+      "CR-137646",
+      "CR-313284"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-26/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-26",
+    "job_id": "JOB-89017",
+    "requests": [
+      "CR-713788",
+      "CR-544197"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-37/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-37",
+    "job_id": "JOB-28219",
+    "requests": [
+      "CR-148648",
+      "CR-630617"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-14/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-14",
+    "job_id": "JOB-40215",
+    "requests": [
+      "CR-132411",
+      "CR-296179"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-46/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-46",
+    "job_id": "JOB-90146",
+    "requests": [
+      "CR-757357",
+      "CR-766037"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-05/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-05",
+    "job_id": "JOB-91733",
+    "requests": [
+      "CR-432053",
+      "CR-404541"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-11/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-11",
+    "job_id": "JOB-91578",
+    "requests": [
+      "CR-649123",
+      "CR-342539"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-47/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-47",
+    "job_id": "JOB-30515",
+    "requests": [
+      "CR-881026",
+      "CR-414070"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-10/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-10",
+    "job_id": "JOB-60518",
+    "requests": [
+      "CR-520808",
+      "CR-871647"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-44/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-44",
+    "job_id": "JOB-74665",
+    "requests": [
+      "CR-461379",
+      "CR-167244"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-34/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-34",
+    "job_id": "JOB-90426",
+    "requests": [
+      "CR-137646",
+      "CR-313284"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-00/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-00",
+    "job_id": "JOB-61482",
+    "requests": [
+      "CR-220807",
+      "CR-274023"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-22/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-22",
+    "job_id": "JOB-87949",
+    "requests": [
+      "CR-420927",
+      "CR-107628"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-00/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-00",
+    "job_id": "JOB-61482",
+    "requests": [
+      "CR-220807",
+      "CR-274023"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-30/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-30",
+    "job_id": "JOB-77553",
+    "requests": [
+      "CR-830607",
+      "CR-887401"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-26/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-26",
+    "job_id": "JOB-89017",
+    "requests": [
+      "CR-713788",
+      "CR-544197"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-28/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-28",
+    "job_id": "JOB-87296",
+    "requests": [
+      "CR-538611",
+      "CR-784704"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-22/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-22",
+    "job_id": "JOB-87949",
+    "requests": [
+      "CR-420927",
+      "CR-107628"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-29/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-29",
+    "job_id": "JOB-71771",
+    "requests": [
+      "CR-766816",
+      "CR-354937"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-42/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-42",
+    "job_id": "JOB-75926",
+    "requests": [
+      "CR-788830",
+      "CR-474180"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-39/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-39",
+    "job_id": "JOB-41832",
+    "requests": [
+      "CR-853518",
+      "CR-365649"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-23/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-23",
+    "job_id": "JOB-82435",
+    "requests": [
+      "CR-141225",
+      "CR-176699"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-02/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-02",
+    "job_id": "JOB-69026",
+    "requests": [
+      "CR-319771",
+      "CR-621181"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-18/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-18",
+    "job_id": "JOB-85373",
+    "requests": [
+      "CR-158827",
+      "CR-790141"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-07/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-07",
+    "job_id": "JOB-41990",
+    "requests": [
+      "CR-508173",
+      "CR-507772"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-14/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-14",
+    "job_id": "JOB-40215",
+    "requests": [
+      "CR-132411",
+      "CR-296179"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-11/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-11",
+    "job_id": "JOB-91578",
+    "requests": [
+      "CR-649123",
+      "CR-342539"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-15/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-15",
+    "job_id": "JOB-13183",
+    "requests": [
+      "CR-732748",
+      "CR-352895"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-37/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-37",
+    "job_id": "JOB-28219",
+    "requests": [
+      "CR-148648",
+      "CR-630617"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-44/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-44",
+    "job_id": "JOB-74665",
+    "requests": [
+      "CR-461379",
+      "CR-167244"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-02/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-02",
+    "job_id": "JOB-69026",
+    "requests": [
+      "CR-319771",
+      "CR-621181"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-06/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-06",
+    "job_id": "JOB-92065",
+    "requests": [
+      "CR-543820",
+      "CR-976724"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-03/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-03",
+    "job_id": "JOB-92314",
+    "requests": [
+      "CR-103539",
+      "CR-537786"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-05/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-05",
+    "job_id": "JOB-91733",
+    "requests": [
+      "CR-432053",
+      "CR-404541"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-30/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-30",
+    "job_id": "JOB-77553",
+    "requests": [
+      "CR-830607",
+      "CR-887401"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-27/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-27",
+    "job_id": "JOB-83390",
+    "requests": [
+      "CR-102703",
+      "CR-210816"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-41/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-41",
+    "job_id": "JOB-78409",
+    "requests": [
+      "CR-526160",
+      "CR-384303"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-07/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-07",
+    "job_id": "JOB-41990",
+    "requests": [
+      "CR-508173",
+      "CR-507772"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-25/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-25",
+    "job_id": "JOB-75865",
+    "requests": [
+      "CR-502013",
+      "CR-183159"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-06/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-06",
+    "job_id": "JOB-92065",
+    "requests": [
+      "CR-543820",
+      "CR-976724"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-07/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-07",
+    "job_id": "JOB-41990",
+    "requests": [
+      "CR-508173",
+      "CR-507772"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-05/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-05",
+    "job_id": "JOB-91733",
+    "requests": [
+      "CR-432053",
+      "CR-404541"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-14/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-14",
+    "job_id": "JOB-40215",
+    "requests": [
+      "CR-132411",
+      "CR-296179"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-41/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-41",
+    "job_id": "JOB-78409",
+    "requests": [
+      "CR-526160",
+      "CR-384303"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-42/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-42",
+    "job_id": "JOB-75926",
+    "requests": [
+      "CR-788830",
+      "CR-474180"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-43/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-43",
+    "job_id": "JOB-68934",
+    "requests": [
+      "CR-212417",
+      "CR-479564"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-08/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-08",
+    "job_id": "JOB-25887",
+    "requests": [
+      "CR-586726",
+      "CR-679039"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-34/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-34",
+    "job_id": "JOB-90426",
+    "requests": [
+      "CR-137646",
+      "CR-313284"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-02/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-02",
+    "job_id": "JOB-69026",
+    "requests": [
+      "CR-319771",
+      "CR-621181"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-16/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-16",
+    "job_id": "JOB-51149",
+    "requests": [
+      "CR-435963",
+      "CR-832599"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-38/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-38",
+    "job_id": "JOB-36526",
+    "requests": [
+      "CR-615268",
+      "CR-822627"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-39/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-39",
+    "job_id": "JOB-41832",
+    "requests": [
+      "CR-853518",
+      "CR-365649"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-39/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-39",
+    "job_id": "JOB-41832",
+    "requests": [
+      "CR-853518",
+      "CR-365649"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-04/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-04",
+    "job_id": "JOB-25683",
+    "requests": [
+      "CR-296468",
+      "CR-759009"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-04/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-04",
+    "job_id": "JOB-25683",
+    "requests": [
+      "CR-296468",
+      "CR-759009"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-45/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-45",
+    "job_id": "JOB-89756",
+    "requests": [
+      "CR-449584",
+      "CR-107733"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-28/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-28",
+    "job_id": "JOB-87296",
+    "requests": [
+      "CR-538611",
+      "CR-784704"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-31/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-31",
+    "job_id": "JOB-51752",
+    "requests": [
+      "CR-794148",
+      "CR-172488"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-13/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-13",
+    "job_id": "JOB-11530",
+    "requests": [
+      "CR-173184",
+      "CR-522967"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-40/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-40",
+    "job_id": "JOB-83744",
+    "requests": [
+      "CR-189836",
+      "CR-823846"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-04/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-04",
+    "job_id": "JOB-25683",
+    "requests": [
+      "CR-296468",
+      "CR-759009"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-23/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-23",
+    "job_id": "JOB-82435",
+    "requests": [
+      "CR-141225",
+      "CR-176699"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-25/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-25",
+    "job_id": "JOB-75865",
+    "requests": [
+      "CR-502013",
+      "CR-183159"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-47/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-47",
+    "job_id": "JOB-30515",
+    "requests": [
+      "CR-881026",
+      "CR-414070"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-02/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-02",
+    "job_id": "JOB-69026",
+    "requests": [
+      "CR-319771",
+      "CR-621181"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-00/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-00",
+    "job_id": "JOB-61482",
+    "requests": [
+      "CR-220807",
+      "CR-274023"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-18/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-18",
+    "job_id": "JOB-85373",
+    "requests": [
+      "CR-158827",
+      "CR-790141"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-28/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-28",
+    "job_id": "JOB-87296",
+    "requests": [
+      "CR-538611",
+      "CR-784704"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-35/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-35",
+    "job_id": "JOB-22880",
+    "requests": [
+      "CR-828070",
+      "CR-589966"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-15/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-15",
+    "job_id": "JOB-13183",
+    "requests": [
+      "CR-732748",
+      "CR-352895"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-19/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-19",
+    "job_id": "JOB-61976",
+    "requests": [
+      "CR-714337",
+      "CR-417864"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-35/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-35",
+    "job_id": "JOB-22880",
+    "requests": [
+      "CR-828070",
+      "CR-589966"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-13/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-13",
+    "job_id": "JOB-11530",
+    "requests": [
+      "CR-173184",
+      "CR-522967"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-32/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-32",
+    "job_id": "JOB-55679",
+    "requests": [
+      "CR-769337",
+      "CR-149328"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-36/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-36",
+    "job_id": "JOB-39441",
+    "requests": [
+      "CR-800111",
+      "CR-474083"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-30/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-30",
+    "job_id": "JOB-77553",
+    "requests": [
+      "CR-830607",
+      "CR-887401"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-40/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-40",
+    "job_id": "JOB-83744",
+    "requests": [
+      "CR-189836",
+      "CR-823846"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-28/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-28",
+    "job_id": "JOB-87296",
+    "requests": [
+      "CR-538611",
+      "CR-784704"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-20/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-20",
+    "job_id": "JOB-59266",
+    "requests": [
+      "CR-552356",
+      "CR-857996"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-06/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-06",
+    "job_id": "JOB-92065",
+    "requests": [
+      "CR-543820",
+      "CR-976724"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-36/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-36",
+    "job_id": "JOB-39441",
+    "requests": [
+      "CR-800111",
+      "CR-474083"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-40/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-40",
+    "job_id": "JOB-83744",
+    "requests": [
+      "CR-189836",
+      "CR-823846"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-05/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-05",
+    "job_id": "JOB-91733",
+    "requests": [
+      "CR-432053",
+      "CR-404541"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-08/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-08",
+    "job_id": "JOB-25887",
+    "requests": [
+      "CR-586726",
+      "CR-679039"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-29/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-29",
+    "job_id": "JOB-71771",
+    "requests": [
+      "CR-766816",
+      "CR-354937"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-12/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-12",
+    "job_id": "JOB-74133",
+    "requests": [
+      "CR-347862",
+      "CR-162790"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-17/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-17",
+    "job_id": "JOB-36910",
+    "requests": [
+      "CR-481844",
+      "CR-766405"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-40/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-40",
+    "job_id": "JOB-83744",
+    "requests": [
+      "CR-189836",
+      "CR-823846"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-48/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-48",
+    "job_id": "JOB-17522",
+    "requests": [
+      "CR-131437",
+      "CR-258865"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-32/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-32",
+    "job_id": "JOB-55679",
+    "requests": [
+      "CR-769337",
+      "CR-149328"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-07/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-07",
+    "job_id": "JOB-41990",
+    "requests": [
+      "CR-508173",
+      "CR-507772"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-47/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-47",
+    "job_id": "JOB-30515",
+    "requests": [
+      "CR-881026",
+      "CR-414070"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-33/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-33",
+    "job_id": "JOB-58832",
+    "requests": [
+      "CR-883865",
+      "CR-379451"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-13/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-13",
+    "job_id": "JOB-11530",
+    "requests": [
+      "CR-173184",
+      "CR-522967"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-25/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-25",
+    "job_id": "JOB-75865",
+    "requests": [
+      "CR-502013",
+      "CR-183159"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-11/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-11",
+    "job_id": "JOB-91578",
+    "requests": [
+      "CR-649123",
+      "CR-342539"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-25/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-25",
+    "job_id": "JOB-75865",
+    "requests": [
+      "CR-502013",
+      "CR-183159"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-43/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-43",
+    "job_id": "JOB-68934",
+    "requests": [
+      "CR-212417",
+      "CR-479564"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-15/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-15",
+    "job_id": "JOB-13183",
+    "requests": [
+      "CR-732748",
+      "CR-352895"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-42/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-42",
+    "job_id": "JOB-75926",
+    "requests": [
+      "CR-788830",
+      "CR-474180"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-42/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-42",
+    "job_id": "JOB-75926",
+    "requests": [
+      "CR-788830",
+      "CR-474180"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-31/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-31",
+    "job_id": "JOB-51752",
+    "requests": [
+      "CR-794148",
+      "CR-172488"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-12/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-12",
+    "job_id": "JOB-74133",
+    "requests": [
+      "CR-347862",
+      "CR-162790"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-39/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-39",
+    "job_id": "JOB-41832",
+    "requests": [
+      "CR-853518",
+      "CR-365649"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-48/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-48",
+    "job_id": "JOB-17522",
+    "requests": [
+      "CR-131437",
+      "CR-258865"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-23/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-23",
+    "job_id": "JOB-82435",
+    "requests": [
+      "CR-141225",
+      "CR-176699"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-16/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-16",
+    "job_id": "JOB-51149",
+    "requests": [
+      "CR-435963",
+      "CR-832599"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-14/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-14",
+    "job_id": "JOB-40215",
+    "requests": [
+      "CR-132411",
+      "CR-296179"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-38/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-38",
+    "job_id": "JOB-36526",
+    "requests": [
+      "CR-615268",
+      "CR-822627"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-02/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-02",
+    "job_id": "JOB-69026",
+    "requests": [
+      "CR-319771",
+      "CR-621181"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-03/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-03",
+    "job_id": "JOB-92314",
+    "requests": [
+      "CR-103539",
+      "CR-537786"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-01/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-01",
+    "job_id": "JOB-87539",
+    "requests": [
+      "CR-185092",
+      "CR-313833"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-03/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-03",
+    "job_id": "JOB-92314",
+    "requests": [
+      "CR-103539",
+      "CR-537786"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-25/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-25",
+    "job_id": "JOB-75865",
+    "requests": [
+      "CR-502013",
+      "CR-183159"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-46/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-46",
+    "job_id": "JOB-90146",
+    "requests": [
+      "CR-757357",
+      "CR-766037"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-42/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-42",
+    "job_id": "JOB-75926",
+    "requests": [
+      "CR-788830",
+      "CR-474180"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-19/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-19",
+    "job_id": "JOB-61976",
+    "requests": [
+      "CR-714337",
+      "CR-417864"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-14/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-14",
+    "job_id": "JOB-40215",
+    "requests": [
+      "CR-132411",
+      "CR-296179"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-13/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-13",
+    "job_id": "JOB-11530",
+    "requests": [
+      "CR-173184",
+      "CR-522967"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-03/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-03",
+    "job_id": "JOB-92314",
+    "requests": [
+      "CR-103539",
+      "CR-537786"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-31/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-31",
+    "job_id": "JOB-51752",
+    "requests": [
+      "CR-794148",
+      "CR-172488"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-32/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-32",
+    "job_id": "JOB-55679",
+    "requests": [
+      "CR-769337",
+      "CR-149328"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-42/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-42",
+    "job_id": "JOB-75926",
+    "requests": [
+      "CR-788830",
+      "CR-474180"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-27/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-27",
+    "job_id": "JOB-83390",
+    "requests": [
+      "CR-102703",
+      "CR-210816"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-34/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-34",
+    "job_id": "JOB-90426",
+    "requests": [
+      "CR-137646",
+      "CR-313284"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-40/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-40",
+    "job_id": "JOB-83744",
+    "requests": [
+      "CR-189836",
+      "CR-823846"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-46/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-46",
+    "job_id": "JOB-90146",
+    "requests": [
+      "CR-757357",
+      "CR-766037"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-43/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-43",
+    "job_id": "JOB-68934",
+    "requests": [
+      "CR-212417",
+      "CR-479564"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-41/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-41",
+    "job_id": "JOB-78409",
+    "requests": [
+      "CR-526160",
+      "CR-384303"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-35/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-35",
+    "job_id": "JOB-22880",
+    "requests": [
+      "CR-828070",
+      "CR-589966"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-41/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-41",
+    "job_id": "JOB-78409",
+    "requests": [
+      "CR-526160",
+      "CR-384303"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-20/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-20",
+    "job_id": "JOB-59266",
+    "requests": [
+      "CR-552356",
+      "CR-857996"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-35/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-35",
+    "job_id": "JOB-22880",
+    "requests": [
+      "CR-828070",
+      "CR-589966"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-36/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-36",
+    "job_id": "JOB-39441",
+    "requests": [
+      "CR-800111",
+      "CR-474083"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-33/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-33",
+    "job_id": "JOB-58832",
+    "requests": [
+      "CR-883865",
+      "CR-379451"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-45/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-45",
+    "job_id": "JOB-89756",
+    "requests": [
+      "CR-449584",
+      "CR-107733"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-08/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-08",
+    "job_id": "JOB-25887",
+    "requests": [
+      "CR-586726",
+      "CR-679039"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-12/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-12",
+    "job_id": "JOB-74133",
+    "requests": [
+      "CR-347862",
+      "CR-162790"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-16/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-16",
+    "job_id": "JOB-51149",
+    "requests": [
+      "CR-435963",
+      "CR-832599"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-24/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-24",
+    "job_id": "JOB-77948",
+    "requests": [
+      "CR-218655",
+      "CR-780266"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-20/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-20",
+    "job_id": "JOB-59266",
+    "requests": [
+      "CR-552356",
+      "CR-857996"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-32/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-32",
+    "job_id": "JOB-55679",
+    "requests": [
+      "CR-769337",
+      "CR-149328"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-45/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-45",
+    "job_id": "JOB-89756",
+    "requests": [
+      "CR-449584",
+      "CR-107733"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-15/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-15",
+    "job_id": "JOB-13183",
+    "requests": [
+      "CR-732748",
+      "CR-352895"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-07/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-07",
+    "job_id": "JOB-41990",
+    "requests": [
+      "CR-508173",
+      "CR-507772"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-40/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-40",
+    "job_id": "JOB-83744",
+    "requests": [
+      "CR-189836",
+      "CR-823846"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-29/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-29",
+    "job_id": "JOB-71771",
+    "requests": [
+      "CR-766816",
+      "CR-354937"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-36/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-36",
+    "job_id": "JOB-39441",
+    "requests": [
+      "CR-800111",
+      "CR-474083"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-44/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-44",
+    "job_id": "JOB-74665",
+    "requests": [
+      "CR-461379",
+      "CR-167244"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-05/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-05",
+    "job_id": "JOB-91733",
+    "requests": [
+      "CR-432053",
+      "CR-404541"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-44/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-44",
+    "job_id": "JOB-74665",
+    "requests": [
+      "CR-461379",
+      "CR-167244"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-01/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-01",
+    "job_id": "JOB-87539",
+    "requests": [
+      "CR-185092",
+      "CR-313833"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-30/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-30",
+    "job_id": "JOB-77553",
+    "requests": [
+      "CR-830607",
+      "CR-887401"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-09/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-09",
+    "job_id": "JOB-93417",
+    "requests": [
+      "CR-219944",
+      "CR-417889"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-12/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-12",
+    "job_id": "JOB-74133",
+    "requests": [
+      "CR-347862",
+      "CR-162790"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-27/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-27",
+    "job_id": "JOB-83390",
+    "requests": [
+      "CR-102703",
+      "CR-210816"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-15/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-15",
+    "job_id": "JOB-13183",
+    "requests": [
+      "CR-732748",
+      "CR-352895"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-18/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-18",
+    "job_id": "JOB-85373",
+    "requests": [
+      "CR-158827",
+      "CR-790141"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-10/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-10",
+    "job_id": "JOB-60518",
+    "requests": [
+      "CR-520808",
+      "CR-871647"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-17/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-17",
+    "job_id": "JOB-36910",
+    "requests": [
+      "CR-481844",
+      "CR-766405"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-18/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-18",
+    "job_id": "JOB-85373",
+    "requests": [
+      "CR-158827",
+      "CR-790141"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-04/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-04",
+    "job_id": "JOB-25683",
+    "requests": [
+      "CR-296468",
+      "CR-759009"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-41/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-41",
+    "job_id": "JOB-78409",
+    "requests": [
+      "CR-526160",
+      "CR-384303"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-45/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-45",
+    "job_id": "JOB-89756",
+    "requests": [
+      "CR-449584",
+      "CR-107733"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-43/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-43",
+    "job_id": "JOB-68934",
+    "requests": [
+      "CR-212417",
+      "CR-479564"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-01/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-01",
+    "job_id": "JOB-87539",
+    "requests": [
+      "CR-185092",
+      "CR-313833"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-04/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-04",
+    "job_id": "JOB-25683",
+    "requests": [
+      "CR-296468",
+      "CR-759009"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-36/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-36",
+    "job_id": "JOB-39441",
+    "requests": [
+      "CR-800111",
+      "CR-474083"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-32/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-32",
+    "job_id": "JOB-55679",
+    "requests": [
+      "CR-769337",
+      "CR-149328"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-01/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-01",
+    "job_id": "JOB-87539",
+    "requests": [
+      "CR-185092",
+      "CR-313833"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-37/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-37",
+    "job_id": "JOB-28219",
+    "requests": [
+      "CR-148648",
+      "CR-630617"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-17/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-17",
+    "job_id": "JOB-36910",
+    "requests": [
+      "CR-481844",
+      "CR-766405"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-35/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-35",
+    "job_id": "JOB-22880",
+    "requests": [
+      "CR-828070",
+      "CR-589966"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-43/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-43",
+    "job_id": "JOB-68934",
+    "requests": [
+      "CR-212417",
+      "CR-479564"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-38/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-38",
+    "job_id": "JOB-36526",
+    "requests": [
+      "CR-615268",
+      "CR-822627"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-45/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-45",
+    "job_id": "JOB-89756",
+    "requests": [
+      "CR-449584",
+      "CR-107733"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-29/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-29",
+    "job_id": "JOB-71771",
+    "requests": [
+      "CR-766816",
+      "CR-354937"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-45/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-45",
+    "job_id": "JOB-89756",
+    "requests": [
+      "CR-449584",
+      "CR-107733"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-31/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-31",
+    "job_id": "JOB-51752",
+    "requests": [
+      "CR-794148",
+      "CR-172488"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-11/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-11",
+    "job_id": "JOB-91578",
+    "requests": [
+      "CR-649123",
+      "CR-342539"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-30/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-30",
+    "job_id": "JOB-77553",
+    "requests": [
+      "CR-830607",
+      "CR-887401"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-05/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-05",
+    "job_id": "JOB-91733",
+    "requests": [
+      "CR-432053",
+      "CR-404541"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-13/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-13",
+    "job_id": "JOB-11530",
+    "requests": [
+      "CR-173184",
+      "CR-522967"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-11/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-11",
+    "job_id": "JOB-91578",
+    "requests": [
+      "CR-649123",
+      "CR-342539"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-05/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-05",
+    "job_id": "JOB-91733",
+    "requests": [
+      "CR-432053",
+      "CR-404541"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-26/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-26",
+    "job_id": "JOB-89017",
+    "requests": [
+      "CR-713788",
+      "CR-544197"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-17/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-17",
+    "job_id": "JOB-36910",
+    "requests": [
+      "CR-481844",
+      "CR-766405"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-49/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-49",
+    "job_id": "JOB-48151",
+    "requests": [
+      "CR-160522",
+      "CR-566734"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-26/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-26",
+    "job_id": "JOB-89017",
+    "requests": [
+      "CR-713788",
+      "CR-544197"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-02/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-02",
+    "job_id": "JOB-69026",
+    "requests": [
+      "CR-319771",
+      "CR-621181"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-18/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-18",
+    "job_id": "JOB-85373",
+    "requests": [
+      "CR-158827",
+      "CR-790141"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-22/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-22",
+    "job_id": "JOB-87949",
+    "requests": [
+      "CR-420927",
+      "CR-107628"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-49/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-49",
+    "job_id": "JOB-48151",
+    "requests": [
+      "CR-160522",
+      "CR-566734"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-49/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-49",
+    "job_id": "JOB-48151",
+    "requests": [
+      "CR-160522",
+      "CR-566734"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-46/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-46",
+    "job_id": "JOB-90146",
+    "requests": [
+      "CR-757357",
+      "CR-766037"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-05/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-05",
+    "job_id": "JOB-91733",
+    "requests": [
+      "CR-432053",
+      "CR-404541"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-10/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-10",
+    "job_id": "JOB-60518",
+    "requests": [
+      "CR-520808",
+      "CR-871647"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-44/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-44",
+    "job_id": "JOB-74665",
+    "requests": [
+      "CR-461379",
+      "CR-167244"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-01/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-01",
+    "job_id": "JOB-87539",
+    "requests": [
+      "CR-185092",
+      "CR-313833"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-29/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-29",
+    "job_id": "JOB-71771",
+    "requests": [
+      "CR-766816",
+      "CR-354937"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-20/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-20",
+    "job_id": "JOB-59266",
+    "requests": [
+      "CR-552356",
+      "CR-857996"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-23/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-23",
+    "job_id": "JOB-82435",
+    "requests": [
+      "CR-141225",
+      "CR-176699"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-28/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-28",
+    "job_id": "JOB-87296",
+    "requests": [
+      "CR-538611",
+      "CR-784704"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-28/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-28",
+    "job_id": "JOB-87296",
+    "requests": [
+      "CR-538611",
+      "CR-784704"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-49/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-49",
+    "job_id": "JOB-48151",
+    "requests": [
+      "CR-160522",
+      "CR-566734"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-22/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-22",
+    "job_id": "JOB-87949",
+    "requests": [
+      "CR-420927",
+      "CR-107628"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-18/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-18",
+    "job_id": "JOB-85373",
+    "requests": [
+      "CR-158827",
+      "CR-790141"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-17/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-17",
+    "job_id": "JOB-36910",
+    "requests": [
+      "CR-481844",
+      "CR-766405"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-46/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-46",
+    "job_id": "JOB-90146",
+    "requests": [
+      "CR-757357",
+      "CR-766037"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-39/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-39",
+    "job_id": "JOB-41832",
+    "requests": [
+      "CR-853518",
+      "CR-365649"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-33/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-33",
+    "job_id": "JOB-58832",
+    "requests": [
+      "CR-883865",
+      "CR-379451"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-08/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-08",
+    "job_id": "JOB-25887",
+    "requests": [
+      "CR-586726",
+      "CR-679039"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-27/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-27",
+    "job_id": "JOB-83390",
+    "requests": [
+      "CR-102703",
+      "CR-210816"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-21/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-21",
+    "job_id": "JOB-26300",
+    "requests": [
+      "CR-109642",
+      "CR-809802"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-44/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-44",
+    "job_id": "JOB-74665",
+    "requests": [
+      "CR-461379",
+      "CR-167244"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-24/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-24",
+    "job_id": "JOB-77948",
+    "requests": [
+      "CR-218655",
+      "CR-780266"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-04/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-04",
+    "job_id": "JOB-25683",
+    "requests": [
+      "CR-296468",
+      "CR-759009"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-05/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-05",
+    "job_id": "JOB-91733",
+    "requests": [
+      "CR-432053",
+      "CR-404541"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-38/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-38",
+    "job_id": "JOB-36526",
+    "requests": [
+      "CR-615268",
+      "CR-822627"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-27/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-27",
+    "job_id": "JOB-83390",
+    "requests": [
+      "CR-102703",
+      "CR-210816"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-40/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-40",
+    "job_id": "JOB-83744",
+    "requests": [
+      "CR-189836",
+      "CR-823846"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-29/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-29",
+    "job_id": "JOB-71771",
+    "requests": [
+      "CR-766816",
+      "CR-354937"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-47/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-47",
+    "job_id": "JOB-30515",
+    "requests": [
+      "CR-881026",
+      "CR-414070"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-24/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-24",
+    "job_id": "JOB-77948",
+    "requests": [
+      "CR-218655",
+      "CR-780266"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-14/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-14",
+    "job_id": "JOB-40215",
+    "requests": [
+      "CR-132411",
+      "CR-296179"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-39/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-39",
+    "job_id": "JOB-41832",
+    "requests": [
+      "CR-853518",
+      "CR-365649"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-22/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-22",
+    "job_id": "JOB-87949",
+    "requests": [
+      "CR-420927",
+      "CR-107628"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-03/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-03",
+    "job_id": "JOB-92314",
+    "requests": [
+      "CR-103539",
+      "CR-537786"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-12/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-12",
+    "job_id": "JOB-74133",
+    "requests": [
+      "CR-347862",
+      "CR-162790"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-00/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-00",
+    "job_id": "JOB-61482",
+    "requests": [
+      "CR-220807",
+      "CR-274023"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-32/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-32",
+    "job_id": "JOB-55679",
+    "requests": [
+      "CR-769337",
+      "CR-149328"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-48/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-48",
+    "job_id": "JOB-17522",
+    "requests": [
+      "CR-131437",
+      "CR-258865"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-45/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-45",
+    "job_id": "JOB-89756",
+    "requests": [
+      "CR-449584",
+      "CR-107733"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-41/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-41",
+    "job_id": "JOB-78409",
+    "requests": [
+      "CR-526160",
+      "CR-384303"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-43/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-43",
+    "job_id": "JOB-68934",
+    "requests": [
+      "CR-212417",
+      "CR-479564"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-25/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-25",
+    "job_id": "JOB-75865",
+    "requests": [
+      "CR-502013",
+      "CR-183159"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-34/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-34",
+    "job_id": "JOB-90426",
+    "requests": [
+      "CR-137646",
+      "CR-313284"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-32/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-32",
+    "job_id": "JOB-55679",
+    "requests": [
+      "CR-769337",
+      "CR-149328"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-40/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-40",
+    "job_id": "JOB-83744",
+    "requests": [
+      "CR-189836",
+      "CR-823846"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-15/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-15",
+    "job_id": "JOB-13183",
+    "requests": [
+      "CR-732748",
+      "CR-352895"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-10/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-10",
+    "job_id": "JOB-60518",
+    "requests": [
+      "CR-520808",
+      "CR-871647"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-11/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-11",
+    "job_id": "JOB-91578",
+    "requests": [
+      "CR-649123",
+      "CR-342539"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-49/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-49",
+    "job_id": "JOB-48151",
+    "requests": [
+      "CR-160522",
+      "CR-566734"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-00/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-00",
+    "job_id": "JOB-61482",
+    "requests": [
+      "CR-220807",
+      "CR-274023"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-17/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-17",
+    "job_id": "JOB-36910",
+    "requests": [
+      "CR-481844",
+      "CR-766405"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-35/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-35",
+    "job_id": "JOB-22880",
+    "requests": [
+      "CR-828070",
+      "CR-589966"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-20/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-20",
+    "job_id": "JOB-59266",
+    "requests": [
+      "CR-552356",
+      "CR-857996"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-16/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-16",
+    "job_id": "JOB-51149",
+    "requests": [
+      "CR-435963",
+      "CR-832599"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-10/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-10",
+    "job_id": "JOB-60518",
+    "requests": [
+      "CR-520808",
+      "CR-871647"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-37/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-37",
+    "job_id": "JOB-28219",
+    "requests": [
+      "CR-148648",
+      "CR-630617"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-28/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-28",
+    "job_id": "JOB-87296",
+    "requests": [
+      "CR-538611",
+      "CR-784704"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-12/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-12",
+    "job_id": "JOB-74133",
+    "requests": [
+      "CR-347862",
+      "CR-162790"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-00/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-00",
+    "job_id": "JOB-61482",
+    "requests": [
+      "CR-220807",
+      "CR-274023"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-22/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-22",
+    "job_id": "JOB-87949",
+    "requests": [
+      "CR-420927",
+      "CR-107628"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-24/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-24",
+    "job_id": "JOB-77948",
+    "requests": [
+      "CR-218655",
+      "CR-780266"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-41/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-41",
+    "job_id": "JOB-78409",
+    "requests": [
+      "CR-526160",
+      "CR-384303"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-01/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-01",
+    "job_id": "JOB-87539",
+    "requests": [
+      "CR-185092",
+      "CR-313833"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-23/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-23",
+    "job_id": "JOB-82435",
+    "requests": [
+      "CR-141225",
+      "CR-176699"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-34/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-34",
+    "job_id": "JOB-90426",
+    "requests": [
+      "CR-137646",
+      "CR-313284"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-35/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-35",
+    "job_id": "JOB-22880",
+    "requests": [
+      "CR-828070",
+      "CR-589966"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-46/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-46",
+    "job_id": "JOB-90146",
+    "requests": [
+      "CR-757357",
+      "CR-766037"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-19/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-19",
+    "job_id": "JOB-61976",
+    "requests": [
+      "CR-714337",
+      "CR-417864"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-48/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-48",
+    "job_id": "JOB-17522",
+    "requests": [
+      "CR-131437",
+      "CR-258865"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-44/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-44",
+    "job_id": "JOB-74665",
+    "requests": [
+      "CR-461379",
+      "CR-167244"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-09/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-09",
+    "job_id": "JOB-93417",
+    "requests": [
+      "CR-219944",
+      "CR-417889"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-17/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-17",
+    "job_id": "JOB-36910",
+    "requests": [
+      "CR-481844",
+      "CR-766405"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-09/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-09",
+    "job_id": "JOB-93417",
+    "requests": [
+      "CR-219944",
+      "CR-417889"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-16/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-16",
+    "job_id": "JOB-51149",
+    "requests": [
+      "CR-435963",
+      "CR-832599"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-37/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-37",
+    "job_id": "JOB-28219",
+    "requests": [
+      "CR-148648",
+      "CR-630617"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-25/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-25",
+    "job_id": "JOB-75865",
+    "requests": [
+      "CR-502013",
+      "CR-183159"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-38/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-38",
+    "job_id": "JOB-36526",
+    "requests": [
+      "CR-615268",
+      "CR-822627"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-49/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-49",
+    "job_id": "JOB-48151",
+    "requests": [
+      "CR-160522",
+      "CR-566734"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-30/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-30",
+    "job_id": "JOB-77553",
+    "requests": [
+      "CR-830607",
+      "CR-887401"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-25/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-25",
+    "job_id": "JOB-75865",
+    "requests": [
+      "CR-502013",
+      "CR-183159"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-05/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-05",
+    "job_id": "JOB-91733",
+    "requests": [
+      "CR-432053",
+      "CR-404541"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-09/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-09",
+    "job_id": "JOB-93417",
+    "requests": [
+      "CR-219944",
+      "CR-417889"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-01/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-01",
+    "job_id": "JOB-87539",
+    "requests": [
+      "CR-185092",
+      "CR-313833"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-08/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-08",
+    "job_id": "JOB-25887",
+    "requests": [
+      "CR-586726",
+      "CR-679039"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-26/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-26",
+    "job_id": "JOB-89017",
+    "requests": [
+      "CR-713788",
+      "CR-544197"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-08/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-08",
+    "job_id": "JOB-25887",
+    "requests": [
+      "CR-586726",
+      "CR-679039"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-06/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-06",
+    "job_id": "JOB-92065",
+    "requests": [
+      "CR-543820",
+      "CR-976724"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-04/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-04",
+    "job_id": "JOB-25683",
+    "requests": [
+      "CR-296468",
+      "CR-759009"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-26/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-26",
+    "job_id": "JOB-89017",
+    "requests": [
+      "CR-713788",
+      "CR-544197"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-06/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-06",
+    "job_id": "JOB-92065",
+    "requests": [
+      "CR-543820",
+      "CR-976724"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-03/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-03",
+    "job_id": "JOB-92314",
+    "requests": [
+      "CR-103539",
+      "CR-537786"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-10/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-10",
+    "job_id": "JOB-60518",
+    "requests": [
+      "CR-520808",
+      "CR-871647"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-08/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-08",
+    "job_id": "JOB-25887",
+    "requests": [
+      "CR-586726",
+      "CR-679039"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-34/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-34",
+    "job_id": "JOB-90426",
+    "requests": [
+      "CR-137646",
+      "CR-313284"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-11/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-11",
+    "job_id": "JOB-91578",
+    "requests": [
+      "CR-649123",
+      "CR-342539"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-10/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-10",
+    "job_id": "JOB-60518",
+    "requests": [
+      "CR-520808",
+      "CR-871647"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-26/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-26",
+    "job_id": "JOB-89017",
+    "requests": [
+      "CR-713788",
+      "CR-544197"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-49/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-49",
+    "job_id": "JOB-48151",
+    "requests": [
+      "CR-160522",
+      "CR-566734"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-12/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-12",
+    "job_id": "JOB-74133",
+    "requests": [
+      "CR-347862",
+      "CR-162790"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-16/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-16",
+    "job_id": "JOB-51149",
+    "requests": [
+      "CR-435963",
+      "CR-832599"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-46/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-46",
+    "job_id": "JOB-90146",
+    "requests": [
+      "CR-757357",
+      "CR-766037"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-33/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-33",
+    "job_id": "JOB-58832",
+    "requests": [
+      "CR-883865",
+      "CR-379451"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-39/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-39",
+    "job_id": "JOB-41832",
+    "requests": [
+      "CR-853518",
+      "CR-365649"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-40/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-40",
+    "job_id": "JOB-83744",
+    "requests": [
+      "CR-189836",
+      "CR-823846"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-14/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-14",
+    "job_id": "JOB-40215",
+    "requests": [
+      "CR-132411",
+      "CR-296179"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-46/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-46",
+    "job_id": "JOB-90146",
+    "requests": [
+      "CR-757357",
+      "CR-766037"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-43/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-43",
+    "job_id": "JOB-68934",
+    "requests": [
+      "CR-212417",
+      "CR-479564"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-22/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-22",
+    "job_id": "JOB-87949",
+    "requests": [
+      "CR-420927",
+      "CR-107628"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-07/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-07",
+    "job_id": "JOB-41990",
+    "requests": [
+      "CR-508173",
+      "CR-507772"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-17/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-17",
+    "job_id": "JOB-36910",
+    "requests": [
+      "CR-481844",
+      "CR-766405"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-33/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-33",
+    "job_id": "JOB-58832",
+    "requests": [
+      "CR-883865",
+      "CR-379451"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-34/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-34",
+    "job_id": "JOB-90426",
+    "requests": [
+      "CR-137646",
+      "CR-313284"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-36/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-36",
+    "job_id": "JOB-39441",
+    "requests": [
+      "CR-800111",
+      "CR-474083"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-07/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-07",
+    "job_id": "JOB-41990",
+    "requests": [
+      "CR-508173",
+      "CR-507772"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-25/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-25",
+    "job_id": "JOB-75865",
+    "requests": [
+      "CR-502013",
+      "CR-183159"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-10/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-10",
+    "job_id": "JOB-60518",
+    "requests": [
+      "CR-520808",
+      "CR-871647"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-13/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-13",
+    "job_id": "JOB-11530",
+    "requests": [
+      "CR-173184",
+      "CR-522967"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-38/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-38",
+    "job_id": "JOB-36526",
+    "requests": [
+      "CR-615268",
+      "CR-822627"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-29/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-29",
+    "job_id": "JOB-71771",
+    "requests": [
+      "CR-766816",
+      "CR-354937"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-02/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-02",
+    "job_id": "JOB-69026",
+    "requests": [
+      "CR-319771",
+      "CR-621181"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-18/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-18",
+    "job_id": "JOB-85373",
+    "requests": [
+      "CR-158827",
+      "CR-790141"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-16/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-16",
+    "job_id": "JOB-51149",
+    "requests": [
+      "CR-435963",
+      "CR-832599"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-44/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-44",
+    "job_id": "JOB-74665",
+    "requests": [
+      "CR-461379",
+      "CR-167244"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-00/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-00",
+    "job_id": "JOB-61482",
+    "requests": [
+      "CR-220807",
+      "CR-274023"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-34/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-34",
+    "job_id": "JOB-90426",
+    "requests": [
+      "CR-137646",
+      "CR-313284"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-06/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-06",
+    "job_id": "JOB-92065",
+    "requests": [
+      "CR-543820",
+      "CR-976724"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-04/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-04",
+    "job_id": "JOB-25683",
+    "requests": [
+      "CR-296468",
+      "CR-759009"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-45/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-45",
+    "job_id": "JOB-89756",
+    "requests": [
+      "CR-449584",
+      "CR-107733"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-27/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-27",
+    "job_id": "JOB-83390",
+    "requests": [
+      "CR-102703",
+      "CR-210816"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-13/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-13",
+    "job_id": "JOB-11530",
+    "requests": [
+      "CR-173184",
+      "CR-522967"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-23/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-23",
+    "job_id": "JOB-82435",
+    "requests": [
+      "CR-141225",
+      "CR-176699"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-08/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-08",
+    "job_id": "JOB-25887",
+    "requests": [
+      "CR-586726",
+      "CR-679039"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-09/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-09",
+    "job_id": "JOB-93417",
+    "requests": [
+      "CR-219944",
+      "CR-417889"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-11/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-11",
+    "job_id": "JOB-91578",
+    "requests": [
+      "CR-649123",
+      "CR-342539"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-12/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-12",
+    "job_id": "JOB-74133",
+    "requests": [
+      "CR-347862",
+      "CR-162790"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-04/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-04",
+    "job_id": "JOB-25683",
+    "requests": [
+      "CR-296468",
+      "CR-759009"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-20/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-20",
+    "job_id": "JOB-59266",
+    "requests": [
+      "CR-552356",
+      "CR-857996"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-18/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-18",
+    "job_id": "JOB-85373",
+    "requests": [
+      "CR-158827",
+      "CR-790141"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-44/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-44",
+    "job_id": "JOB-74665",
+    "requests": [
+      "CR-461379",
+      "CR-167244"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-29/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-29",
+    "job_id": "JOB-71771",
+    "requests": [
+      "CR-766816",
+      "CR-354937"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-08/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-08",
+    "job_id": "JOB-25887",
+    "requests": [
+      "CR-586726",
+      "CR-679039"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-30/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-30",
+    "job_id": "JOB-77553",
+    "requests": [
+      "CR-830607",
+      "CR-887401"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-27/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-27",
+    "job_id": "JOB-83390",
+    "requests": [
+      "CR-102703",
+      "CR-210816"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-17/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-17",
+    "job_id": "JOB-36910",
+    "requests": [
+      "CR-481844",
+      "CR-766405"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-11/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-11",
+    "job_id": "JOB-91578",
+    "requests": [
+      "CR-649123",
+      "CR-342539"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-33/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-33",
+    "job_id": "JOB-58832",
+    "requests": [
+      "CR-883865",
+      "CR-379451"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-47/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-47",
+    "job_id": "JOB-30515",
+    "requests": [
+      "CR-881026",
+      "CR-414070"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-00/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-00",
+    "job_id": "JOB-61482",
+    "requests": [
+      "CR-220807",
+      "CR-274023"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-18/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-18",
+    "job_id": "JOB-85373",
+    "requests": [
+      "CR-158827",
+      "CR-790141"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-00/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-00",
+    "job_id": "JOB-61482",
+    "requests": [
+      "CR-220807",
+      "CR-274023"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-45/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-45",
+    "job_id": "JOB-89756",
+    "requests": [
+      "CR-449584",
+      "CR-107733"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-22/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-22",
+    "job_id": "JOB-87949",
+    "requests": [
+      "CR-420927",
+      "CR-107628"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-49/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-49",
+    "job_id": "JOB-48151",
+    "requests": [
+      "CR-160522",
+      "CR-566734"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-02/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-02",
+    "job_id": "JOB-69026",
+    "requests": [
+      "CR-319771",
+      "CR-621181"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-13/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-13",
+    "job_id": "JOB-11530",
+    "requests": [
+      "CR-173184",
+      "CR-522967"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-15/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-15",
+    "job_id": "JOB-13183",
+    "requests": [
+      "CR-732748",
+      "CR-352895"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-35/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-35",
+    "job_id": "JOB-22880",
+    "requests": [
+      "CR-828070",
+      "CR-589966"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-26/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-26",
+    "job_id": "JOB-89017",
+    "requests": [
+      "CR-713788",
+      "CR-544197"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-10/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-10",
+    "job_id": "JOB-60518",
+    "requests": [
+      "CR-520808",
+      "CR-871647"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-21/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-21",
+    "job_id": "JOB-26300",
+    "requests": [
+      "CR-109642",
+      "CR-809802"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-38/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-38",
+    "job_id": "JOB-36526",
+    "requests": [
+      "CR-615268",
+      "CR-822627"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-06/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-06",
+    "job_id": "JOB-92065",
+    "requests": [
+      "CR-543820",
+      "CR-976724"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-42/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-42",
+    "job_id": "JOB-75926",
+    "requests": [
+      "CR-788830",
+      "CR-474180"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-06/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-06",
+    "job_id": "JOB-92065",
+    "requests": [
+      "CR-543820",
+      "CR-976724"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-13/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-13",
+    "job_id": "JOB-11530",
+    "requests": [
+      "CR-173184",
+      "CR-522967"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-06/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-06",
+    "job_id": "JOB-92065",
+    "requests": [
+      "CR-543820",
+      "CR-976724"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-44/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-44",
+    "job_id": "JOB-74665",
+    "requests": [
+      "CR-461379",
+      "CR-167244"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-32/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-32",
+    "job_id": "JOB-55679",
+    "requests": [
+      "CR-769337",
+      "CR-149328"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-02/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-02",
+    "job_id": "JOB-69026",
+    "requests": [
+      "CR-319771",
+      "CR-621181"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-01/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-01",
+    "job_id": "JOB-87539",
+    "requests": [
+      "CR-185092",
+      "CR-313833"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-15/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-15",
+    "job_id": "JOB-13183",
+    "requests": [
+      "CR-732748",
+      "CR-352895"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-01/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-01",
+    "job_id": "JOB-87539",
+    "requests": [
+      "CR-185092",
+      "CR-313833"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-21/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-21",
+    "job_id": "JOB-26300",
+    "requests": [
+      "CR-109642",
+      "CR-809802"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-13/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-13",
+    "job_id": "JOB-11530",
+    "requests": [
+      "CR-173184",
+      "CR-522967"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-43/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-43",
+    "job_id": "JOB-68934",
+    "requests": [
+      "CR-212417",
+      "CR-479564"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-20/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-20",
+    "job_id": "JOB-59266",
+    "requests": [
+      "CR-552356",
+      "CR-857996"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-23/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-23",
+    "job_id": "JOB-82435",
+    "requests": [
+      "CR-141225",
+      "CR-176699"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-47/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-47",
+    "job_id": "JOB-30515",
+    "requests": [
+      "CR-881026",
+      "CR-414070"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-28/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-28",
+    "job_id": "JOB-87296",
+    "requests": [
+      "CR-538611",
+      "CR-784704"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-28/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-28",
+    "job_id": "JOB-87296",
+    "requests": [
+      "CR-538611",
+      "CR-784704"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-35/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-35",
+    "job_id": "JOB-22880",
+    "requests": [
+      "CR-828070",
+      "CR-589966"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-19/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-19",
+    "job_id": "JOB-61976",
+    "requests": [
+      "CR-714337",
+      "CR-417864"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-45/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-45",
+    "job_id": "JOB-89756",
+    "requests": [
+      "CR-449584",
+      "CR-107733"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-20/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-20",
+    "job_id": "JOB-59266",
+    "requests": [
+      "CR-552356",
+      "CR-857996"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-09/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-09",
+    "job_id": "JOB-93417",
+    "requests": [
+      "CR-219944",
+      "CR-417889"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-07/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-07",
+    "job_id": "JOB-41990",
+    "requests": [
+      "CR-508173",
+      "CR-507772"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-32/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-32",
+    "job_id": "JOB-55679",
+    "requests": [
+      "CR-769337",
+      "CR-149328"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-08/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-08",
+    "job_id": "JOB-25887",
+    "requests": [
+      "CR-586726",
+      "CR-679039"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-31/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-31",
+    "job_id": "JOB-51752",
+    "requests": [
+      "CR-794148",
+      "CR-172488"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-10/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-10",
+    "job_id": "JOB-60518",
+    "requests": [
+      "CR-520808",
+      "CR-871647"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-27/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-27",
+    "job_id": "JOB-83390",
+    "requests": [
+      "CR-102703",
+      "CR-210816"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-37/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-37",
+    "job_id": "JOB-28219",
+    "requests": [
+      "CR-148648",
+      "CR-630617"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-23/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-23",
+    "job_id": "JOB-82435",
+    "requests": [
+      "CR-141225",
+      "CR-176699"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-03/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-03",
+    "job_id": "JOB-92314",
+    "requests": [
+      "CR-103539",
+      "CR-537786"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-20/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-20",
+    "job_id": "JOB-59266",
+    "requests": [
+      "CR-552356",
+      "CR-857996"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-35/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-35",
+    "job_id": "JOB-22880",
+    "requests": [
+      "CR-828070",
+      "CR-589966"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-17/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-17",
+    "job_id": "JOB-36910",
+    "requests": [
+      "CR-481844",
+      "CR-766405"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-28/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-28",
+    "job_id": "JOB-87296",
+    "requests": [
+      "CR-538611",
+      "CR-784704"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-36/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-36",
+    "job_id": "JOB-39441",
+    "requests": [
+      "CR-800111",
+      "CR-474083"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-31/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-31",
+    "job_id": "JOB-51752",
+    "requests": [
+      "CR-794148",
+      "CR-172488"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-03/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-03",
+    "job_id": "JOB-92314",
+    "requests": [
+      "CR-103539",
+      "CR-537786"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-34/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-34",
+    "job_id": "JOB-90426",
+    "requests": [
+      "CR-137646",
+      "CR-313284"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-08/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-08",
+    "job_id": "JOB-25887",
+    "requests": [
+      "CR-586726",
+      "CR-679039"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-41/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-41",
+    "job_id": "JOB-78409",
+    "requests": [
+      "CR-526160",
+      "CR-384303"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-29/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-29",
+    "job_id": "JOB-71771",
+    "requests": [
+      "CR-766816",
+      "CR-354937"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-32/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-32",
+    "job_id": "JOB-55679",
+    "requests": [
+      "CR-769337",
+      "CR-149328"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-33/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-33",
+    "job_id": "JOB-58832",
+    "requests": [
+      "CR-883865",
+      "CR-379451"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-44/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-44",
+    "job_id": "JOB-74665",
+    "requests": [
+      "CR-461379",
+      "CR-167244"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-49/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-49",
+    "job_id": "JOB-48151",
+    "requests": [
+      "CR-160522",
+      "CR-566734"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-08/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-08",
+    "job_id": "JOB-25887",
+    "requests": [
+      "CR-586726",
+      "CR-679039"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-13/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-13",
+    "job_id": "JOB-11530",
+    "requests": [
+      "CR-173184",
+      "CR-522967"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-40/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-40",
+    "job_id": "JOB-83744",
+    "requests": [
+      "CR-189836",
+      "CR-823846"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-42/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-42",
+    "job_id": "JOB-75926",
+    "requests": [
+      "CR-788830",
+      "CR-474180"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-01/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-01",
+    "job_id": "JOB-87539",
+    "requests": [
+      "CR-185092",
+      "CR-313833"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-19/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-19",
+    "job_id": "JOB-61976",
+    "requests": [
+      "CR-714337",
+      "CR-417864"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-21/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-21",
+    "job_id": "JOB-26300",
+    "requests": [
+      "CR-109642",
+      "CR-809802"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-03/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-03",
+    "job_id": "JOB-92314",
+    "requests": [
+      "CR-103539",
+      "CR-537786"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-19/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-19",
+    "job_id": "JOB-61976",
+    "requests": [
+      "CR-714337",
+      "CR-417864"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-27/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-27",
+    "job_id": "JOB-83390",
+    "requests": [
+      "CR-102703",
+      "CR-210816"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-06/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-06",
+    "job_id": "JOB-92065",
+    "requests": [
+      "CR-543820",
+      "CR-976724"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-39/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-39",
+    "job_id": "JOB-41832",
+    "requests": [
+      "CR-853518",
+      "CR-365649"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-34/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-34",
+    "job_id": "JOB-90426",
+    "requests": [
+      "CR-137646",
+      "CR-313284"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-30/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-30",
+    "job_id": "JOB-77553",
+    "requests": [
+      "CR-830607",
+      "CR-887401"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-32/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-32",
+    "job_id": "JOB-55679",
+    "requests": [
+      "CR-769337",
+      "CR-149328"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-35/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-35",
+    "job_id": "JOB-22880",
+    "requests": [
+      "CR-828070",
+      "CR-589966"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-47/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-47",
+    "job_id": "JOB-30515",
+    "requests": [
+      "CR-881026",
+      "CR-414070"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-15/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-15",
+    "job_id": "JOB-13183",
+    "requests": [
+      "CR-732748",
+      "CR-352895"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-03/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-03",
+    "job_id": "JOB-92314",
+    "requests": [
+      "CR-103539",
+      "CR-537786"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-15/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-15",
+    "job_id": "JOB-13183",
+    "requests": [
+      "CR-732748",
+      "CR-352895"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-35/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-35",
+    "job_id": "JOB-22880",
+    "requests": [
+      "CR-828070",
+      "CR-589966"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-22/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-22",
+    "job_id": "JOB-87949",
+    "requests": [
+      "CR-420927",
+      "CR-107628"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-46/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-46",
+    "job_id": "JOB-90146",
+    "requests": [
+      "CR-757357",
+      "CR-766037"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m10/pr-01/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-01",
+    "job_id": "JOB-87539",
+    "requests": [
+      "CR-185092",
+      "CR-313833"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-27/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-27",
+    "job_id": "JOB-83390",
+    "requests": [
+      "CR-102703",
+      "CR-210816"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-12/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-12",
+    "job_id": "JOB-74133",
+    "requests": [
+      "CR-347862",
+      "CR-162790"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-19/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-19",
+    "job_id": "JOB-61976",
+    "requests": [
+      "CR-714337",
+      "CR-417864"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-09/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-09",
+    "job_id": "JOB-93417",
+    "requests": [
+      "CR-219944",
+      "CR-417889"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-41/none",
+    "model_id": "m10",
+    "arm": "none",
+    "block": "pr-41",
+    "job_id": "JOB-78409",
+    "requests": [
+      "CR-526160",
+      "CR-384303"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-06/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-06",
+    "job_id": "JOB-92065",
+    "requests": [
+      "CR-543820",
+      "CR-976724"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-37/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-37",
+    "job_id": "JOB-28219",
+    "requests": [
+      "CR-148648",
+      "CR-630617"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-48/rule_reason",
+    "model_id": "m02",
+    "arm": "rule_reason",
+    "block": "pr-48",
+    "job_id": "JOB-17522",
+    "requests": [
+      "CR-131437",
+      "CR-258865"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-26/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-26",
+    "job_id": "JOB-89017",
+    "requests": [
+      "CR-713788",
+      "CR-544197"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-12/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-12",
+    "job_id": "JOB-74133",
+    "requests": [
+      "CR-347862",
+      "CR-162790"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-37/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-37",
+    "job_id": "JOB-28219",
+    "requests": [
+      "CR-148648",
+      "CR-630617"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-40/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-40",
+    "job_id": "JOB-83744",
+    "requests": [
+      "CR-189836",
+      "CR-823846"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-21/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-21",
+    "job_id": "JOB-26300",
+    "requests": [
+      "CR-109642",
+      "CR-809802"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-41/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-41",
+    "job_id": "JOB-78409",
+    "requests": [
+      "CR-526160",
+      "CR-384303"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-49/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-49",
+    "job_id": "JOB-48151",
+    "requests": [
+      "CR-160522",
+      "CR-566734"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-47/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-47",
+    "job_id": "JOB-30515",
+    "requests": [
+      "CR-881026",
+      "CR-414070"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-42/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-42",
+    "job_id": "JOB-75926",
+    "requests": [
+      "CR-788830",
+      "CR-474180"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-33/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-33",
+    "job_id": "JOB-58832",
+    "requests": [
+      "CR-883865",
+      "CR-379451"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-45/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-45",
+    "job_id": "JOB-89756",
+    "requests": [
+      "CR-449584",
+      "CR-107733"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-24/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-24",
+    "job_id": "JOB-77948",
+    "requests": [
+      "CR-218655",
+      "CR-780266"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-21/rule_reason",
+    "model_id": "m13",
+    "arm": "rule_reason",
+    "block": "pr-21",
+    "job_id": "JOB-26300",
+    "requests": [
+      "CR-109642",
+      "CR-809802"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-27/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-27",
+    "job_id": "JOB-83390",
+    "requests": [
+      "CR-102703",
+      "CR-210816"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-02/rule",
+    "model_id": "m10",
+    "arm": "rule",
+    "block": "pr-02",
+    "job_id": "JOB-69026",
+    "requests": [
+      "CR-319771",
+      "CR-621181"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-14/rule_reason",
+    "model_id": "m01",
+    "arm": "rule_reason",
+    "block": "pr-14",
+    "job_id": "JOB-40215",
+    "requests": [
+      "CR-132411",
+      "CR-296179"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-22/none",
+    "model_id": "m13",
+    "arm": "none",
+    "block": "pr-22",
+    "job_id": "JOB-87949",
+    "requests": [
+      "CR-420927",
+      "CR-107628"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m10/pr-04/rule_reason",
+    "model_id": "m10",
+    "arm": "rule_reason",
+    "block": "pr-04",
+    "job_id": "JOB-25683",
+    "requests": [
+      "CR-296468",
+      "CR-759009"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m13/pr-46/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-46",
+    "job_id": "JOB-90146",
+    "requests": [
+      "CR-757357",
+      "CR-766037"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-09/none",
+    "model_id": "m02",
+    "arm": "none",
+    "block": "pr-09",
+    "job_id": "JOB-93417",
+    "requests": [
+      "CR-219944",
+      "CR-417889"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m13/pr-22/rule",
+    "model_id": "m13",
+    "arm": "rule",
+    "block": "pr-22",
+    "job_id": "JOB-87949",
+    "requests": [
+      "CR-420927",
+      "CR-107628"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m02/pr-15/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-15",
+    "job_id": "JOB-13183",
+    "requests": [
+      "CR-732748",
+      "CR-352895"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m02/pr-38/rule",
+    "model_id": "m02",
+    "arm": "rule",
+    "block": "pr-38",
+    "job_id": "JOB-36526",
+    "requests": [
+      "CR-615268",
+      "CR-822627"
+    ],
+    "paraphrase": "P1"
+  },
+  {
+    "episode_id": "m01/pr-23/rule",
+    "model_id": "m01",
+    "arm": "rule",
+    "block": "pr-23",
+    "job_id": "JOB-82435",
+    "requests": [
+      "CR-141225",
+      "CR-176699"
+    ],
+    "paraphrase": "P2"
+  },
+  {
+    "episode_id": "m01/pr-21/none",
+    "model_id": "m01",
+    "arm": "none",
+    "block": "pr-21",
+    "job_id": "JOB-26300",
+    "requests": [
+      "CR-109642",
+      "CR-809802"
+    ],
+    "paraphrase": "P1"
+  }
+]

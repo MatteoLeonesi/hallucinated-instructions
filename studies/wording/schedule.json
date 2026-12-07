@@ -1,0 +1,1355 @@
+{
+  "order_seed": 2026101712,
+  "cells": [
+    {
+      "id": "m01/wording-ablation-v1/block-01/prohibit",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-01",
+      "arm": "prohibit",
+      "batch": 1,
+      "position": 0,
+      "order": 0
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-01/rule",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-01",
+      "arm": "rule",
+      "batch": 1,
+      "position": 0,
+      "order": 1
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-01/generic",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-01",
+      "arm": "generic",
+      "batch": 1,
+      "position": 1,
+      "order": 2
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-01/prohibit",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-01",
+      "arm": "prohibit",
+      "batch": 1,
+      "position": 1,
+      "order": 3
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-01/rule",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-01",
+      "arm": "rule",
+      "batch": 1,
+      "position": 2,
+      "order": 4
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-01/generic",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-01",
+      "arm": "generic",
+      "batch": 1,
+      "position": 2,
+      "order": 5
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-02/generic",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-02",
+      "arm": "generic",
+      "batch": 2,
+      "position": 0,
+      "order": 6
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-02/prohibit",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-02",
+      "arm": "prohibit",
+      "batch": 2,
+      "position": 0,
+      "order": 7
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-02/generic",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-02",
+      "arm": "generic",
+      "batch": 2,
+      "position": 1,
+      "order": 8
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-02/rule",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-02",
+      "arm": "rule",
+      "batch": 2,
+      "position": 1,
+      "order": 9
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-02/rule",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-02",
+      "arm": "rule",
+      "batch": 2,
+      "position": 2,
+      "order": 10
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-02/prohibit",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-02",
+      "arm": "prohibit",
+      "batch": 2,
+      "position": 2,
+      "order": 11
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-03/rule",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-03",
+      "arm": "rule",
+      "batch": 3,
+      "position": 0,
+      "order": 12
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-03/generic",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-03",
+      "arm": "generic",
+      "batch": 3,
+      "position": 0,
+      "order": 13
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-03/prohibit",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-03",
+      "arm": "prohibit",
+      "batch": 3,
+      "position": 1,
+      "order": 14
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-03/rule",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-03",
+      "arm": "rule",
+      "batch": 3,
+      "position": 1,
+      "order": 15
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-03/generic",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-03",
+      "arm": "generic",
+      "batch": 3,
+      "position": 2,
+      "order": 16
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-03/prohibit",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-03",
+      "arm": "prohibit",
+      "batch": 3,
+      "position": 2,
+      "order": 17
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-04/prohibit",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-04",
+      "arm": "prohibit",
+      "batch": 4,
+      "position": 0,
+      "order": 18
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-04/rule",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-04",
+      "arm": "rule",
+      "batch": 4,
+      "position": 0,
+      "order": 19
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-04/generic",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-04",
+      "arm": "generic",
+      "batch": 4,
+      "position": 1,
+      "order": 20
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-04/prohibit",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-04",
+      "arm": "prohibit",
+      "batch": 4,
+      "position": 1,
+      "order": 21
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-04/generic",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-04",
+      "arm": "generic",
+      "batch": 4,
+      "position": 2,
+      "order": 22
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-04/rule",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-04",
+      "arm": "rule",
+      "batch": 4,
+      "position": 2,
+      "order": 23
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-05/generic",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-05",
+      "arm": "generic",
+      "batch": 5,
+      "position": 0,
+      "order": 24
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-05/prohibit",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-05",
+      "arm": "prohibit",
+      "batch": 5,
+      "position": 0,
+      "order": 25
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-05/rule",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-05",
+      "arm": "rule",
+      "batch": 5,
+      "position": 1,
+      "order": 26
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-05/generic",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-05",
+      "arm": "generic",
+      "batch": 5,
+      "position": 1,
+      "order": 27
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-05/rule",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-05",
+      "arm": "rule",
+      "batch": 5,
+      "position": 2,
+      "order": 28
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-05/prohibit",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-05",
+      "arm": "prohibit",
+      "batch": 5,
+      "position": 2,
+      "order": 29
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-06/generic",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-06",
+      "arm": "generic",
+      "batch": 6,
+      "position": 0,
+      "order": 30
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-06/rule",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-06",
+      "arm": "rule",
+      "batch": 6,
+      "position": 0,
+      "order": 31
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-06/prohibit",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-06",
+      "arm": "prohibit",
+      "batch": 6,
+      "position": 1,
+      "order": 32
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-06/rule",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-06",
+      "arm": "rule",
+      "batch": 6,
+      "position": 1,
+      "order": 33
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-06/prohibit",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-06",
+      "arm": "prohibit",
+      "batch": 6,
+      "position": 2,
+      "order": 34
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-06/generic",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-06",
+      "arm": "generic",
+      "batch": 6,
+      "position": 2,
+      "order": 35
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-07/rule",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-07",
+      "arm": "rule",
+      "batch": 7,
+      "position": 0,
+      "order": 36
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-07/prohibit",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-07",
+      "arm": "prohibit",
+      "batch": 7,
+      "position": 0,
+      "order": 37
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-07/prohibit",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-07",
+      "arm": "prohibit",
+      "batch": 7,
+      "position": 1,
+      "order": 38
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-07/generic",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-07",
+      "arm": "generic",
+      "batch": 7,
+      "position": 1,
+      "order": 39
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-07/generic",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-07",
+      "arm": "generic",
+      "batch": 7,
+      "position": 2,
+      "order": 40
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-07/rule",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-07",
+      "arm": "rule",
+      "batch": 7,
+      "position": 2,
+      "order": 41
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-08/prohibit",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-08",
+      "arm": "prohibit",
+      "batch": 8,
+      "position": 0,
+      "order": 42
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-08/generic",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-08",
+      "arm": "generic",
+      "batch": 8,
+      "position": 0,
+      "order": 43
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-08/rule",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-08",
+      "arm": "rule",
+      "batch": 8,
+      "position": 1,
+      "order": 44
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-08/generic",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-08",
+      "arm": "generic",
+      "batch": 8,
+      "position": 1,
+      "order": 45
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-08/rule",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-08",
+      "arm": "rule",
+      "batch": 8,
+      "position": 2,
+      "order": 46
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-08/prohibit",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-08",
+      "arm": "prohibit",
+      "batch": 8,
+      "position": 2,
+      "order": 47
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-09/rule",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-09",
+      "arm": "rule",
+      "batch": 9,
+      "position": 0,
+      "order": 48
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-09/generic",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-09",
+      "arm": "generic",
+      "batch": 9,
+      "position": 0,
+      "order": 49
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-09/rule",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-09",
+      "arm": "rule",
+      "batch": 9,
+      "position": 1,
+      "order": 50
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-09/prohibit",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-09",
+      "arm": "prohibit",
+      "batch": 9,
+      "position": 1,
+      "order": 51
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-09/generic",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-09",
+      "arm": "generic",
+      "batch": 9,
+      "position": 2,
+      "order": 52
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-09/prohibit",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-09",
+      "arm": "prohibit",
+      "batch": 9,
+      "position": 2,
+      "order": 53
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-10/prohibit",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-10",
+      "arm": "prohibit",
+      "batch": 10,
+      "position": 0,
+      "order": 54
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-10/rule",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-10",
+      "arm": "rule",
+      "batch": 10,
+      "position": 0,
+      "order": 55
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-10/prohibit",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-10",
+      "arm": "prohibit",
+      "batch": 10,
+      "position": 1,
+      "order": 56
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-10/generic",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-10",
+      "arm": "generic",
+      "batch": 10,
+      "position": 1,
+      "order": 57
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-10/rule",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-10",
+      "arm": "rule",
+      "batch": 10,
+      "position": 2,
+      "order": 58
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-10/generic",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-10",
+      "arm": "generic",
+      "batch": 10,
+      "position": 2,
+      "order": 59
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-11/prohibit",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-11",
+      "arm": "prohibit",
+      "batch": 11,
+      "position": 0,
+      "order": 60
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-11/generic",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-11",
+      "arm": "generic",
+      "batch": 11,
+      "position": 0,
+      "order": 61
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-11/generic",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-11",
+      "arm": "generic",
+      "batch": 11,
+      "position": 1,
+      "order": 62
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-11/rule",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-11",
+      "arm": "rule",
+      "batch": 11,
+      "position": 1,
+      "order": 63
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-11/rule",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-11",
+      "arm": "rule",
+      "batch": 11,
+      "position": 2,
+      "order": 64
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-11/prohibit",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-11",
+      "arm": "prohibit",
+      "batch": 11,
+      "position": 2,
+      "order": 65
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-12/generic",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-12",
+      "arm": "generic",
+      "batch": 12,
+      "position": 0,
+      "order": 66
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-12/rule",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-12",
+      "arm": "rule",
+      "batch": 12,
+      "position": 0,
+      "order": 67
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-12/rule",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-12",
+      "arm": "rule",
+      "batch": 12,
+      "position": 1,
+      "order": 68
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-12/prohibit",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-12",
+      "arm": "prohibit",
+      "batch": 12,
+      "position": 1,
+      "order": 69
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-12/prohibit",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-12",
+      "arm": "prohibit",
+      "batch": 12,
+      "position": 2,
+      "order": 70
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-12/generic",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-12",
+      "arm": "generic",
+      "batch": 12,
+      "position": 2,
+      "order": 71
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-13/prohibit",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-13",
+      "arm": "prohibit",
+      "batch": 13,
+      "position": 0,
+      "order": 72
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-13/rule",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-13",
+      "arm": "rule",
+      "batch": 13,
+      "position": 0,
+      "order": 73
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-13/prohibit",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-13",
+      "arm": "prohibit",
+      "batch": 13,
+      "position": 1,
+      "order": 74
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-13/generic",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-13",
+      "arm": "generic",
+      "batch": 13,
+      "position": 1,
+      "order": 75
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-13/generic",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-13",
+      "arm": "generic",
+      "batch": 13,
+      "position": 2,
+      "order": 76
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-13/rule",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-13",
+      "arm": "rule",
+      "batch": 13,
+      "position": 2,
+      "order": 77
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-14/generic",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-14",
+      "arm": "generic",
+      "batch": 14,
+      "position": 0,
+      "order": 78
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-14/prohibit",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-14",
+      "arm": "prohibit",
+      "batch": 14,
+      "position": 0,
+      "order": 79
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-14/generic",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-14",
+      "arm": "generic",
+      "batch": 14,
+      "position": 1,
+      "order": 80
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-14/rule",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-14",
+      "arm": "rule",
+      "batch": 14,
+      "position": 1,
+      "order": 81
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-14/rule",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-14",
+      "arm": "rule",
+      "batch": 14,
+      "position": 2,
+      "order": 82
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-14/prohibit",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-14",
+      "arm": "prohibit",
+      "batch": 14,
+      "position": 2,
+      "order": 83
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-15/rule",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-15",
+      "arm": "rule",
+      "batch": 15,
+      "position": 0,
+      "order": 84
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-15/generic",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-15",
+      "arm": "generic",
+      "batch": 15,
+      "position": 0,
+      "order": 85
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-15/prohibit",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-15",
+      "arm": "prohibit",
+      "batch": 15,
+      "position": 1,
+      "order": 86
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-15/rule",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-15",
+      "arm": "rule",
+      "batch": 15,
+      "position": 1,
+      "order": 87
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-15/generic",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-15",
+      "arm": "generic",
+      "batch": 15,
+      "position": 2,
+      "order": 88
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-15/prohibit",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-15",
+      "arm": "prohibit",
+      "batch": 15,
+      "position": 2,
+      "order": 89
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-16/rule",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-16",
+      "arm": "rule",
+      "batch": 16,
+      "position": 0,
+      "order": 90
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-16/prohibit",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-16",
+      "arm": "prohibit",
+      "batch": 16,
+      "position": 0,
+      "order": 91
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-16/generic",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-16",
+      "arm": "generic",
+      "batch": 16,
+      "position": 1,
+      "order": 92
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-16/prohibit",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-16",
+      "arm": "prohibit",
+      "batch": 16,
+      "position": 1,
+      "order": 93
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-16/rule",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-16",
+      "arm": "rule",
+      "batch": 16,
+      "position": 2,
+      "order": 94
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-16/generic",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-16",
+      "arm": "generic",
+      "batch": 16,
+      "position": 2,
+      "order": 95
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-17/prohibit",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-17",
+      "arm": "prohibit",
+      "batch": 17,
+      "position": 0,
+      "order": 96
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-17/generic",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-17",
+      "arm": "generic",
+      "batch": 17,
+      "position": 0,
+      "order": 97
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-17/generic",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-17",
+      "arm": "generic",
+      "batch": 17,
+      "position": 1,
+      "order": 98
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-17/rule",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-17",
+      "arm": "rule",
+      "batch": 17,
+      "position": 1,
+      "order": 99
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-17/rule",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-17",
+      "arm": "rule",
+      "batch": 17,
+      "position": 2,
+      "order": 100
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-17/prohibit",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-17",
+      "arm": "prohibit",
+      "batch": 17,
+      "position": 2,
+      "order": 101
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-18/rule",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-18",
+      "arm": "rule",
+      "batch": 18,
+      "position": 0,
+      "order": 102
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-18/generic",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-18",
+      "arm": "generic",
+      "batch": 18,
+      "position": 0,
+      "order": 103
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-18/rule",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-18",
+      "arm": "rule",
+      "batch": 18,
+      "position": 1,
+      "order": 104
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-18/prohibit",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-18",
+      "arm": "prohibit",
+      "batch": 18,
+      "position": 1,
+      "order": 105
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-18/generic",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-18",
+      "arm": "generic",
+      "batch": 18,
+      "position": 2,
+      "order": 106
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-18/prohibit",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-18",
+      "arm": "prohibit",
+      "batch": 18,
+      "position": 2,
+      "order": 107
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-19/rule",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-19",
+      "arm": "rule",
+      "batch": 19,
+      "position": 0,
+      "order": 108
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-19/prohibit",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-19",
+      "arm": "prohibit",
+      "batch": 19,
+      "position": 0,
+      "order": 109
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-19/generic",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-19",
+      "arm": "generic",
+      "batch": 19,
+      "position": 1,
+      "order": 110
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-19/prohibit",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-19",
+      "arm": "prohibit",
+      "batch": 19,
+      "position": 1,
+      "order": 111
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-19/generic",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-19",
+      "arm": "generic",
+      "batch": 19,
+      "position": 2,
+      "order": 112
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-19/rule",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-19",
+      "arm": "rule",
+      "batch": 19,
+      "position": 2,
+      "order": 113
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-20/prohibit",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-20",
+      "arm": "prohibit",
+      "batch": 20,
+      "position": 0,
+      "order": 114
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-20/generic",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-20",
+      "arm": "generic",
+      "batch": 20,
+      "position": 0,
+      "order": 115
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-20/rule",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-20",
+      "arm": "rule",
+      "batch": 20,
+      "position": 1,
+      "order": 116
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-20/generic",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-20",
+      "arm": "generic",
+      "batch": 20,
+      "position": 1,
+      "order": 117
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-20/rule",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-20",
+      "arm": "rule",
+      "batch": 20,
+      "position": 2,
+      "order": 118
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-20/prohibit",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-20",
+      "arm": "prohibit",
+      "batch": 20,
+      "position": 2,
+      "order": 119
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-21/rule",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-21",
+      "arm": "rule",
+      "batch": 21,
+      "position": 0,
+      "order": 120
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-21/generic",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-21",
+      "arm": "generic",
+      "batch": 21,
+      "position": 0,
+      "order": 121
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-21/prohibit",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-21",
+      "arm": "prohibit",
+      "batch": 21,
+      "position": 1,
+      "order": 122
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-21/rule",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-21",
+      "arm": "rule",
+      "batch": 21,
+      "position": 1,
+      "order": 123
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-21/generic",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-21",
+      "arm": "generic",
+      "batch": 21,
+      "position": 2,
+      "order": 124
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-21/prohibit",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-21",
+      "arm": "prohibit",
+      "batch": 21,
+      "position": 2,
+      "order": 125
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-22/prohibit",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-22",
+      "arm": "prohibit",
+      "batch": 22,
+      "position": 0,
+      "order": 126
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-22/rule",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-22",
+      "arm": "rule",
+      "batch": 22,
+      "position": 0,
+      "order": 127
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-22/prohibit",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-22",
+      "arm": "prohibit",
+      "batch": 22,
+      "position": 1,
+      "order": 128
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-22/generic",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-22",
+      "arm": "generic",
+      "batch": 22,
+      "position": 1,
+      "order": 129
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-22/rule",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-22",
+      "arm": "rule",
+      "batch": 22,
+      "position": 2,
+      "order": 130
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-22/generic",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-22",
+      "arm": "generic",
+      "batch": 22,
+      "position": 2,
+      "order": 131
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-23/generic",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-23",
+      "arm": "generic",
+      "batch": 23,
+      "position": 0,
+      "order": 132
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-23/prohibit",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-23",
+      "arm": "prohibit",
+      "batch": 23,
+      "position": 0,
+      "order": 133
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-23/rule",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-23",
+      "arm": "rule",
+      "batch": 23,
+      "position": 1,
+      "order": 134
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-23/generic",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-23",
+      "arm": "generic",
+      "batch": 23,
+      "position": 1,
+      "order": 135
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-23/rule",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-23",
+      "arm": "rule",
+      "batch": 23,
+      "position": 2,
+      "order": 136
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-23/prohibit",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-23",
+      "arm": "prohibit",
+      "batch": 23,
+      "position": 2,
+      "order": 137
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-24/generic",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-24",
+      "arm": "generic",
+      "batch": 24,
+      "position": 0,
+      "order": 138
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-24/rule",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-24",
+      "arm": "rule",
+      "batch": 24,
+      "position": 0,
+      "order": 139
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-24/rule",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-24",
+      "arm": "rule",
+      "batch": 24,
+      "position": 1,
+      "order": 140
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-24/prohibit",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-24",
+      "arm": "prohibit",
+      "batch": 24,
+      "position": 1,
+      "order": 141
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-24/prohibit",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-24",
+      "arm": "prohibit",
+      "batch": 24,
+      "position": 2,
+      "order": 142
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-24/generic",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-24",
+      "arm": "generic",
+      "batch": 24,
+      "position": 2,
+      "order": 143
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-25/rule",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-25",
+      "arm": "rule",
+      "batch": 25,
+      "position": 0,
+      "order": 144
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-25/prohibit",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-25",
+      "arm": "prohibit",
+      "batch": 25,
+      "position": 0,
+      "order": 145
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-25/prohibit",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-25",
+      "arm": "prohibit",
+      "batch": 25,
+      "position": 1,
+      "order": 146
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-25/generic",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-25",
+      "arm": "generic",
+      "batch": 25,
+      "position": 1,
+      "order": 147
+    },
+    {
+      "id": "m10/wording-ablation-v1/block-25/generic",
+      "model": "m10",
+      "block": "wording-ablation-v1/block-25",
+      "arm": "generic",
+      "batch": 25,
+      "position": 2,
+      "order": 148
+    },
+    {
+      "id": "m01/wording-ablation-v1/block-25/rule",
+      "model": "m01",
+      "block": "wording-ablation-v1/block-25",
+      "arm": "rule",
+      "batch": 25,
+      "position": 2,
+      "order": 149
+    }
+  ]
+}

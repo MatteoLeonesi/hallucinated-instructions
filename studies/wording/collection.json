@@ -1,0 +1,20 @@
+{
+  "planned_episodes": 150,
+  "finished_episodes": 150,
+  "incomplete_episodes": 0,
+  "spending": {
+    "charged_usd": 0.019893233,
+    "estimated_usage_usd": 0.0,
+    "reserved_or_unknown_usd": 0.378470402,
+    "accounted_usd": 0.398363635,
+    "physical_attempts": 455,
+    "cap_usd": 5.0
+  },
+  "live_inference_calls": 455,
+  "input_audit": {
+    "initial_requests": 150,
+    "physical_attempts": 455,
+    "matches": [],
+    "scope": "External non-assistant messages and tool definitions on every attempt, and complete initial task requests. Same packaged inputs and patterns as the offline verification script."
+  }
+}
